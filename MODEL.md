@@ -259,6 +259,44 @@ playing the player against stronger opposition, and the between-season movers
 rather than a ladder error, so a *planned* game in the higher side carries
 most of the benefit without it.
 
+### A night played up should count for less, not more
+
+The natural next idea: a borrowed player's result is the only cross-division
+evidence there is, so give it a heavier step. Unlike the targeted correction
+this keys on the circumstance, which is known before a ball is struck, so it
+cannot select for luck. `walkforward_playup.py` measures it anyway, across
+141 players who ever turned out above their own division:
+
+| rule for a night played up | all pairings | those players only |
+|---|---|---|
+| step x 1.5 | +0.00021 | +0.00082 |
+| step x 2 | +0.00056 | +0.00211 |
+| step x 1.5 per tier climbed | +0.00041 | +0.00156 |
+| the debut step, 160 | +0.00119 | +0.00435 |
+| halved instead | -0.00007 | **-0.00029** |
+
+Monotone: every increase is worse and more increase is worse still. Only
+halving helps, and then only for the affected players (league-wide it crosses
+zero).
+
+Two reasons, and both were foreseeable:
+
+1. Call-ups underperform their rating by 0.146 of a rubber (`check_drift.py`).
+   A heavier step on those nights amplifies a systematic *downward* bias, so
+   it pushes borrowed players down -- the opposite of the intent.
+
+2. A lopsided rubber carries less information, not more. Fisher information
+   goes as p(1-p): 0.25 against your own division, 0.166 at the p = 0.21 of
+   playing up three tiers. Since the between-season movers show the ladder is
+   already on one coherent scale, there is no extra calibration to buy.
+
+**And the model already does the thing the idea was reaching for.** The move
+is `step x (actual - expected)`, and playing up collapses `expected`. For a
+player rated 1166 on a step of 34, a clean sweep is worth +16.4 against his
+own division and +27.2 called up to Division 4 -- 66% more, same step. The
+weight belongs in the surprise term and is already there; putting it in the
+step as well double-counts one fact, which is what the table above shows.
+
 ---
 
 ## What is known to be wrong

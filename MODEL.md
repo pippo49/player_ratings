@@ -214,6 +214,51 @@ rating and record plainly disagree needs something keyed to that disagreement,
 not a uniformly looser step -- and 23% of the league is in that position, worst
 in Divisions 1 and 2 at 30% and 32%, where careers are longest.
 
+### Targeting the correction makes it worse
+
+The obvious next step was to stop nudging everyone and nudge only the players
+whose record rejects their rating -- won minus expected more than about two
+standard deviations out, the usual one-degree chi-square cut.
+`walkforward_targeted.py` measures it, and it fails:
+
+| variant | all pairings | on the flagged players only |
+|---|---|---|
+| uniform, 0.15 | -0.00034 | -0.00039 |
+| only where rejected, 0.25 | -0.00001 | -0.00023, crosses zero |
+| only where rejected, 0.50 | +0.00023 | **+0.00430** |
+| only where rejected, 1.00 | +0.00082 | **+0.01529** |
+
+Note the last column: the correction is worst exactly where it was aimed. A
+player trips the test *because* the discrepancy is large, and the discrepancy
+is largest where the luck was largest, so selecting on it selects hot streaks
+and then over-corrects them. Only 28 players across both seasons ever trip it.
+
+The uniform nudge works for the opposite reason: it does not choose. It is a
+small bias correction applied to everyone, not a bet on outliers.
+
+**So the targeted fix is dead, measured rather than argued.** If it comes up
+again -- and it is an appealing idea -- this is the table.
+
+### Why Ziye Ke cannot be fixed from his own record
+
+His 12 singles of 2026/27 give a best fit of 1553 with a 95% likelihood
+interval of **1250 to 1793**; his rating of 1166 is outside it, so the record
+does reject the rating. But a 543-point interval is not an estimate. Beating
+the same division repeatedly bounds a player from below and says little else:
+at 1550 he would be expected to take 11.3 of those 12, at 1700 11.7, at 2000
+12.0. Nothing in the record separates those.
+
+Clean sweeps needed to climb from 1166 to 1429: **44** nights at home, **19**
+called up. A captain gets three or four call-ups a season.
+
+Which is the real conclusion, and it is not a model change. The information
+is not in the record, so no estimator recovers it -- every attempt in this
+file is worth about 0.0003 or is negative. What produces new information is
+playing the player against stronger opposition, and the between-season movers
+(see the ladder section) show that the cost of doing so is a call-up effect
+rather than a ladder error, so a *planned* game in the higher side carries
+most of the benefit without it.
+
 ---
 
 ## What is known to be wrong

@@ -59296,12 +59296,44 @@
     "date": "2026-11-24",
     "home": {
       "name": "Morpeth 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Evgeni Genchev",
+          "player_id": "evgeni genchev",
+          "games_won": 1
+        },
+        {
+          "name": "Prateek Godse",
+          "player_id": "prateek godse",
+          "games_won": 2
+        },
+        {
+          "name": "Kevin Fang",
+          "player_id": "kevin fang",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     },
     "away": {
       "name": "Morpeth 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Sanga Quamina",
+          "player_id": "sanga quamina",
+          "games_won": 1
+        },
+        {
+          "name": "Derrick Liu",
+          "player_id": "derrick liu",
+          "games_won": 3
+        },
+        {
+          "name": "Sam Do",
+          "player_id": "sam do",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     }
   },
@@ -59360,12 +59392,44 @@
     "date": "2026-11-11",
     "home": {
       "name": "Fusion 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Maurice Hesse",
+          "player_id": "maurice hesse",
+          "games_won": 2
+        },
+        {
+          "name": "Carl Allen Pangilinan",
+          "player_id": "carl allen pangilinan",
+          "games_won": 2
+        },
+        {
+          "name": "Stephen Ashby",
+          "player_id": "stephen ashby",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Fusion 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Dominik Hilger",
+          "player_id": "dominik hilger",
+          "games_won": 1
+        },
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 2
+        },
+        {
+          "name": "Oleksii Remnov",
+          "player_id": "oleksii remnov",
+          "games_won": 0
+        }
+      ],
       "total_score": 3
     }
   },
@@ -59376,12 +59440,44 @@
     "date": "2026-11-23",
     "home": {
       "name": "Morpeth 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Carsten Hovestadt",
+          "player_id": "carsten hovestadt",
+          "games_won": 1
+        },
+        {
+          "name": "Samson Bekele",
+          "player_id": "samson bekele",
+          "games_won": 2
+        },
+        {
+          "name": "Ahad Miah",
+          "player_id": "ahad miah",
+          "games_won": 0
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Fusion 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Vitalie Stratan",
+          "player_id": "vitalie stratan",
+          "games_won": 2
+        },
+        {
+          "name": "Kaung Htet Paing",
+          "player_id": "kaung htet paing",
+          "games_won": 2
+        },
+        {
+          "name": "Valeri Semeciuc",
+          "player_id": "valeri semeciuc",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     }
   },
@@ -59392,12 +59488,44 @@
     "date": "2026-11-23",
     "home": {
       "name": "Fusion 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 3
+        },
+        {
+          "name": "Rohan Schloss",
+          "player_id": "rohan schloss",
+          "games_won": 2
+        },
+        {
+          "name": "Martin Smith",
+          "player_id": "martin smith",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Morpeth 5",
-      "players": [],
+      "players": [
+        {
+          "name": "James Mullineaux",
+          "player_id": "james mullineaux",
+          "games_won": 1
+        },
+        {
+          "name": "Kimmy Pui Lin Lai-Brown",
+          "player_id": "kimmy pui lin lai brown",
+          "games_won": 1
+        },
+        {
+          "name": "Claire Yan",
+          "player_id": "claire yan",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     }
   },
@@ -59408,12 +59536,44 @@
     "date": "2026-11-24",
     "home": {
       "name": "TJ TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Tanmoy Dey",
+          "player_id": "tanmoy dey",
+          "games_won": 1
+        },
+        {
+          "name": "Abiye Gooding-Jacks",
+          "player_id": "abiye gooding jacks",
+          "games_won": 0
+        },
+        {
+          "name": "Opeyemi Ogunleye",
+          "player_id": "opeyemi ogunleye",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Apex 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Brian Kelleher",
+          "player_id": "brian kelleher",
+          "games_won": 2
+        },
+        {
+          "name": "Fabien Mauroy",
+          "player_id": "fabien mauroy",
+          "games_won": 3
+        },
+        {
+          "name": "Sai Ki Lee",
+          "player_id": "sai ki lee",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     }
   },
@@ -59696,12 +59856,44 @@
     "date": "2026-10-06",
     "home": {
       "name": "Highbury 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Paul Puget",
+          "player_id": "paul puget",
+          "games_won": 1
+        },
+        {
+          "name": "Mike Goodland",
+          "player_id": "mike goodland",
+          "games_won": 2
+        },
+        {
+          "name": "William Mitchell",
+          "player_id": "william mitchell",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Apex 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Philip Parsons",
+          "player_id": "philip parsons",
+          "games_won": 0
+        },
+        {
+          "name": "Srinbas Bhamidipati",
+          "player_id": "srinbas bhamidipati",
+          "games_won": 3
+        },
+        {
+          "name": "Henry Adam",
+          "player_id": "henry adam",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },

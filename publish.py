@@ -39,6 +39,52 @@ PUBLISHED = ["data", "webapp/static/ratings.json"]
 # Where the app is actually served from, which is the only place worth
 # checking. A push can succeed and leave the phone showing last week.
 LIVE_PAYLOAD = "https://pippo49.github.io/player_ratings/ratings.json"
+REPO = "pippo49/player_ratings"
+RUNS_API = f"https://api.github.com/repos/{REPO}/actions/runs"
+ACTIONS_PAGE = f"https://github.com/{REPO}/actions"
+
+
+def _api(url: str):
+    """Read the public Actions API, or None if it cannot be reached.
+
+    The repository is public, so this needs no token. It is advisory: every
+    failure here is swallowed, because the live payload is the authority and
+    this only shortens the wait.
+    """
+    try:
+        req = urllib.request.Request(
+            url, headers={"User-Agent": "player-ratings-publish",
+                          "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return json.loads(r.read())
+    except Exception:
+        return None
+
+
+def _build_failed(sha: str) -> str | None:
+    """Why the page build failed for this commit, or None if it has not.
+
+    Returns a short description naming the step, since "deploy-pages failed"
+    and "the scrape job failed" want different responses from whoever reads
+    the log.
+    """
+    runs = _api(f"{RUNS_API}?head_sha={sha}&per_page=10")
+    if not runs:
+        return None
+    dead = [r for r in runs.get("workflow_runs", [])
+            if r.get("status") == "completed" and r.get("conclusion") == "failure"]
+    if not dead:
+        return None
+    run = dead[0]
+    jobs = _api(run.get("jobs_url", ""))
+    for job in (jobs or {}).get("jobs", []):
+        if job.get("conclusion") != "failure":
+            continue
+        for step in job.get("steps", []):
+            if step.get("conclusion") == "failure":
+                return f"{job.get('name')} failed at step {step.get('number')}, {step.get('name')}"
+        return f"the {job.get('name')} job failed"
+    return f"run {run.get('run_number')} failed"
 
 
 def confirm_live(timeout: int = 240) -> bool:
@@ -59,25 +105,46 @@ def confirm_live(timeout: int = 240) -> bool:
     except (OSError, ValueError, KeyError):
         return True                      # nothing to compare; not a failure
 
+    # Watching the build as well as the payload. On its own, polling the
+    # payload cannot tell "still building" from "the build died four minutes
+    # ago", so a failed deploy used to cost the whole timeout in silence.
+    sha = git("rev-parse", "HEAD", check=False)
+
     stamp("Waiting for the app to serve it…")
-    deadline = time.time() + timeout
-    seen = None
+    start = time.time()
+    deadline = start + timeout
+    seen, told = None, 0.0
     while time.time() < deadline:
         try:
             with urllib.request.urlopen(LIVE_PAYLOAD, timeout=20) as r:
                 seen = json.loads(r.read())["generated_at"]
             if seen == want:
-                stamp("The app is serving the new ratings.")
+                stamp(f"The app is serving the new ratings "
+                      f"({time.time() - start:.0f}s).")
                 return True
         except (urllib.error.URLError, ValueError, KeyError, OSError):
             pass                         # still building, or offline
+
+        if sha:
+            why = _build_failed(sha)
+            if why:
+                stamp(f"The page build failed: {why}")
+                print("  The push itself worked -- the results are committed and\n"
+                      "  pushed. It is the GitHub Pages deploy that died, which it\n"
+                      "  does by itself now and then. Re-run the failed job:\n"
+                      f"    {ACTIONS_PAGE}")
+                return False
+
+        waited = time.time() - start
+        if waited - told >= 30:
+            told = waited
+            stamp(f"  still building… {waited:.0f}s")
         time.sleep(10)
 
     stamp("The push worked but the app is still serving the old ratings.")
     print(f"  live says {seen or 'unreadable'}, this run wrote {want}")
-    print("  The page build is a separate step and fails by itself now and\n"
-          "  then. Open the run and re-run the failed job:\n"
-          "    https://github.com/pippo49/player_ratings/actions")
+    print(f"  Gave up after {timeout}s. The build had not failed outright, so\n"
+          f"  it may yet arrive. Check the run:\n    {ACTIONS_PAGE}")
     return False
 
 

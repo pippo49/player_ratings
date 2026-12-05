@@ -131,7 +131,16 @@ def confirm_live(timeout: int = 240) -> bool:
                 stamp(f"The page build failed: {why}")
                 print("  The push itself worked -- the results are committed and\n"
                       "  pushed. It is the GitHub Pages deploy that died, which it\n"
-                      "  does by itself now and then. Re-run the failed job:\n"
+                      "  does by itself now and then.\n"
+                      "\n"
+                      "  Re-run the WHOLE workflow, not just the failed job. Only\n"
+                      "  re-running the failed job runs the upload step a second\n"
+                      "  time, which leaves two artifacts named github-pages, and\n"
+                      "  deploy-pages refuses to choose between them:\n"
+                      "    Multiple artifacts named \"github-pages\" were\n"
+                      "    unexpectedly found for this workflow run.\n"
+                      "  That turns one flaky deploy into a reliably broken one.\n"
+                      "  Pushing again is just as good and always clean.\n"
                       f"    {ACTIONS_PAGE}")
                 return False
 

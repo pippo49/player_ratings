@@ -59288,5 +59288,965 @@
       ],
       "total_score": 9
     }
+  },
+  {
+    "match_id": "658404",
+    "season": "2026-27",
+    "division": 0,
+    "date": "2026-11-24",
+    "home": {
+      "name": "Morpeth 2",
+      "players": [
+        {
+          "name": "Evgeni Genchev",
+          "player_id": "evgeni genchev",
+          "games_won": 1
+        },
+        {
+          "name": "Prateek Godse",
+          "player_id": "prateek godse",
+          "games_won": 2
+        },
+        {
+          "name": "Kevin Fang",
+          "player_id": "kevin fang",
+          "games_won": 1
+        }
+      ],
+      "total_score": 4
+    },
+    "away": {
+      "name": "Morpeth 3",
+      "players": [
+        {
+          "name": "Sanga Quamina",
+          "player_id": "sanga quamina",
+          "games_won": 1
+        },
+        {
+          "name": "Derrick Liu",
+          "player_id": "derrick liu",
+          "games_won": 3
+        },
+        {
+          "name": "Sam Do",
+          "player_id": "sam do",
+          "games_won": 1
+        }
+      ],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "658405",
+    "season": "2026-27",
+    "division": 0,
+    "date": "2026-11-25",
+    "home": {
+      "name": "Fusion 1",
+      "players": [],
+      "total_score": 3
+    },
+    "away": {
+      "name": "Flick TTC 1",
+      "players": [],
+      "total_score": 7
+    }
+  },
+  {
+    "match_id": "658406",
+    "season": "2026-27",
+    "division": 0,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Apex 1",
+      "players": [],
+      "total_score": 6
+    },
+    "away": {
+      "name": "Moberly 1",
+      "players": [],
+      "total_score": 4
+    }
+  },
+  {
+    "match_id": "658407",
+    "season": "2026-27",
+    "division": 0,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Table Tennis Fight Club 1",
+      "players": [],
+      "total_score": 8
+    },
+    "away": {
+      "name": "Morpeth 1",
+      "players": [],
+      "total_score": 2
+    }
+  },
+  {
+    "match_id": "559402",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-11",
+    "home": {
+      "name": "Fusion 2 Jr",
+      "players": [
+        {
+          "name": "Maurice Hesse",
+          "player_id": "maurice hesse",
+          "games_won": 2
+        },
+        {
+          "name": "Carl Allen Pangilinan",
+          "player_id": "carl allen pangilinan",
+          "games_won": 2
+        },
+        {
+          "name": "Stephen Ashby",
+          "player_id": "stephen ashby",
+          "games_won": 2
+        }
+      ],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Fusion 3",
+      "players": [
+        {
+          "name": "Dominik Hilger",
+          "player_id": "dominik hilger",
+          "games_won": 1
+        },
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 2
+        },
+        {
+          "name": "Oleksii Remnov",
+          "player_id": "oleksii remnov",
+          "games_won": 0
+        }
+      ],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658384",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-23",
+    "home": {
+      "name": "Morpeth 4",
+      "players": [
+        {
+          "name": "Carsten Hovestadt",
+          "player_id": "carsten hovestadt",
+          "games_won": 1
+        },
+        {
+          "name": "Samson Bekele",
+          "player_id": "samson bekele",
+          "games_won": 2
+        },
+        {
+          "name": "Ahad Miah",
+          "player_id": "ahad miah",
+          "games_won": 0
+        }
+      ],
+      "total_score": 3
+    },
+    "away": {
+      "name": "Fusion 4",
+      "players": [
+        {
+          "name": "Vitalie Stratan",
+          "player_id": "vitalie stratan",
+          "games_won": 2
+        },
+        {
+          "name": "Kaung Htet Paing",
+          "player_id": "kaung htet paing",
+          "games_won": 2
+        },
+        {
+          "name": "Valeri Semeciuc",
+          "player_id": "valeri semeciuc",
+          "games_won": 2
+        }
+      ],
+      "total_score": 7
+    }
+  },
+  {
+    "match_id": "658672",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-23",
+    "home": {
+      "name": "Fusion 3",
+      "players": [
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 3
+        },
+        {
+          "name": "Rohan Schloss",
+          "player_id": "rohan schloss",
+          "games_won": 2
+        },
+        {
+          "name": "Martin Smith",
+          "player_id": "martin smith",
+          "games_won": 2
+        }
+      ],
+      "total_score": 8
+    },
+    "away": {
+      "name": "Morpeth 5",
+      "players": [
+        {
+          "name": "James Mullineaux",
+          "player_id": "james mullineaux",
+          "games_won": 1
+        },
+        {
+          "name": "Kimmy Pui Lin Lai-Brown",
+          "player_id": "kimmy pui lin lai brown",
+          "games_won": 1
+        },
+        {
+          "name": "Claire Yan",
+          "player_id": "claire yan",
+          "games_won": 0
+        }
+      ],
+      "total_score": 2
+    }
+  },
+  {
+    "match_id": "658385",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-24",
+    "home": {
+      "name": "TJ TTC 1",
+      "players": [
+        {
+          "name": "Tanmoy Dey",
+          "player_id": "tanmoy dey",
+          "games_won": 1
+        },
+        {
+          "name": "Abiye Gooding-Jacks",
+          "player_id": "abiye gooding jacks",
+          "games_won": 0
+        },
+        {
+          "name": "Opeyemi Ogunleye",
+          "player_id": "opeyemi ogunleye",
+          "games_won": 0
+        }
+      ],
+      "total_score": 1
+    },
+    "away": {
+      "name": "Apex 2",
+      "players": [
+        {
+          "name": "Brian Kelleher",
+          "player_id": "brian kelleher",
+          "games_won": 2
+        },
+        {
+          "name": "Fabien Mauroy",
+          "player_id": "fabien mauroy",
+          "games_won": 3
+        },
+        {
+          "name": "Sai Ki Lee",
+          "player_id": "sai ki lee",
+          "games_won": 3
+        }
+      ],
+      "total_score": 9
+    }
+  },
+  {
+    "match_id": "658673",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-25",
+    "home": {
+      "name": "Moberly 2",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "St Katharines Trust 3",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "658674",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-30",
+    "home": {
+      "name": "Morpeth 5",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "TJ TTC 1",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "658675",
+    "season": "2026-27",
+    "division": 1,
+    "date": "2026-11-30",
+    "home": {
+      "name": "St Katharines Trust 3",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Morpeth 4",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658307",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Morpeth 8",
+      "players": [],
+      "total_score": 6
+    },
+    "away": {
+      "name": "Flick TTC 3",
+      "players": [],
+      "total_score": 4
+    }
+  },
+  {
+    "match_id": "658304",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Greenhouse 2 Jr",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "Irving 1",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "659565",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-11-30",
+    "home": {
+      "name": "St Katharines Trust 4",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "Fulham Brunswick 2",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "659754",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Greenhouse 1",
+      "players": [],
+      "total_score": 6
+    },
+    "away": {
+      "name": "Exiles 2",
+      "players": [],
+      "total_score": 4
+    }
+  },
+  {
+    "match_id": "659564",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-12-01",
+    "home": {
+      "name": "AA Academy 2",
+      "players": [],
+      "total_score": 8
+    },
+    "away": {
+      "name": "Exiles 1",
+      "players": [],
+      "total_score": 2
+    }
+  },
+  {
+    "match_id": "659755",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-12-02",
+    "home": {
+      "name": "Clissold 1",
+      "players": [],
+      "total_score": 1
+    },
+    "away": {
+      "name": "Morpeth 8",
+      "players": [],
+      "total_score": 9
+    }
+  },
+  {
+    "match_id": "659756",
+    "season": "2026-27",
+    "division": 2,
+    "date": "2026-12-02",
+    "home": {
+      "name": "Flick TTC 3",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Irving 1",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658393",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Fusion 6 Jr",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Highbury 1",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658906",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Walworth Enigma",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "Apex 3",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "658889",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Irving 2",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "Highbury 1",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "658894",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Highbury 2",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "Walworth Tigers",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "659684",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-02",
+    "home": {
+      "name": "Moberly 3",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "AA Academy 3",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "660520",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Fusion 6 Jr",
+      "players": [],
+      "total_score": 3
+    },
+    "away": {
+      "name": "Fusion 5",
+      "players": [],
+      "total_score": 7
+    }
+  },
+  {
+    "match_id": "660523",
+    "season": "2026-27",
+    "division": 3,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Table Tennis Fight Club 2",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "Flick TTC 4",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "659539",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-10-06",
+    "home": {
+      "name": "Highbury 3",
+      "players": [
+        {
+          "name": "Paul Puget",
+          "player_id": "paul puget",
+          "games_won": 1
+        },
+        {
+          "name": "Mike Goodland",
+          "player_id": "mike goodland",
+          "games_won": 2
+        },
+        {
+          "name": "William Mitchell",
+          "player_id": "william mitchell",
+          "games_won": 2
+        }
+      ],
+      "total_score": 5
+    },
+    "away": {
+      "name": "Apex 4",
+      "players": [
+        {
+          "name": "Philip Parsons",
+          "player_id": "philip parsons",
+          "games_won": 0
+        },
+        {
+          "name": "Srinbas Bhamidipati",
+          "player_id": "srinbas bhamidipati",
+          "games_won": 3
+        },
+        {
+          "name": "Henry Adam",
+          "player_id": "henry adam",
+          "games_won": 1
+        }
+      ],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "658383",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Morpeth 11 Jr",
+      "players": [],
+      "total_score": 6
+    },
+    "away": {
+      "name": "Morpeth 9",
+      "players": [],
+      "total_score": 4
+    }
+  },
+  {
+    "match_id": "660241",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-12-02",
+    "home": {
+      "name": "Apex 4",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "Flick TTC 5",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "660244",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-12-03",
+    "home": {
+      "name": "Morpeth 9",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Highbury 3",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "660526",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Fusion 8 Jr",
+      "players": [],
+      "total_score": 6
+    },
+    "away": {
+      "name": "Irving 3",
+      "players": [],
+      "total_score": 4
+    }
+  },
+  {
+    "match_id": "660525",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Morpeth 10",
+      "players": [],
+      "total_score": 9
+    },
+    "away": {
+      "name": "St Katharines Trust 6",
+      "players": [],
+      "total_score": 1
+    }
+  },
+  {
+    "match_id": "660529",
+    "season": "2026-27",
+    "division": 4,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Morpeth 11 Jr",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "St Katharines Trust 5",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "654222",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Fusion 9 Jr",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "Fulham Brunswick 3",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "654200",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Clissold 4 Jr",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "TJ TTC 2",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "658921",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-12-01",
+    "home": {
+      "name": "TJ TTC 2",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Table Tennis Fight Club 3",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "660519",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-12-03",
+    "home": {
+      "name": "Fulham Brunswick 4 Jr",
+      "players": [],
+      "total_score": 8
+    },
+    "away": {
+      "name": "Clissold 2",
+      "players": [],
+      "total_score": 2
+    }
+  },
+  {
+    "match_id": "660540",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Fusion 9 Jr",
+      "players": [],
+      "total_score": 4
+    },
+    "away": {
+      "name": "Highbury 4",
+      "players": [],
+      "total_score": 6
+    }
+  },
+  {
+    "match_id": "660521",
+    "season": "2026-27",
+    "division": 5,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Clissold 4 Jr",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "AA Academy 4",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "654191",
+    "season": "2026-27",
+    "division": 6,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Morpeth 13 Jr",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "TJ TTC 3",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "658917",
+    "season": "2026-27",
+    "division": 6,
+    "date": "2026-12-01",
+    "home": {
+      "name": "TJ TTC 3",
+      "players": [],
+      "total_score": 9
+    },
+    "away": {
+      "name": "Fulham Brunswick 5",
+      "players": [],
+      "total_score": 1
+    }
+  },
+  {
+    "match_id": "658915",
+    "season": "2026-27",
+    "division": 6,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Highbury 6",
+      "players": [],
+      "total_score": 2
+    },
+    "away": {
+      "name": "St Katharines Trust 7",
+      "players": [],
+      "total_score": 8
+    }
+  },
+  {
+    "match_id": "659691",
+    "season": "2026-27",
+    "division": 6,
+    "date": "2026-12-02",
+    "home": {
+      "name": "Flick TTC 6",
+      "players": [],
+      "total_score": 10
+    },
+    "away": {
+      "name": "Clissold 5",
+      "players": [],
+      "total_score": 0
+    }
+  },
+  {
+    "match_id": "660522",
+    "season": "2026-27",
+    "division": 6,
+    "date": "2026-12-04",
+    "home": {
+      "name": "Table Tennis Fight Club 4",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Flick TTC 7",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658391",
+    "season": "2026-27",
+    "division": 7,
+    "date": "2026-11-26",
+    "home": {
+      "name": "Fulham Brunswick 6 Jr",
+      "players": [],
+      "total_score": 10
+    },
+    "away": {
+      "name": "Canonbury 1",
+      "players": [],
+      "total_score": 0
+    }
+  },
+  {
+    "match_id": "658390",
+    "season": "2026-27",
+    "division": 7,
+    "date": "2026-11-27",
+    "home": {
+      "name": "Clissold 7 Jr",
+      "players": [],
+      "total_score": 7
+    },
+    "away": {
+      "name": "Wapping 1",
+      "players": [],
+      "total_score": 3
+    }
+  },
+  {
+    "match_id": "658916",
+    "season": "2026-27",
+    "division": 7,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Walworth Wonderers",
+      "players": [],
+      "total_score": 8
+    },
+    "away": {
+      "name": "Canonbury 1",
+      "players": [],
+      "total_score": 2
+    }
+  },
+  {
+    "match_id": "658919",
+    "season": "2026-27",
+    "division": 7,
+    "date": "2026-12-01",
+    "home": {
+      "name": "Highbury 7",
+      "players": [],
+      "total_score": 5
+    },
+    "away": {
+      "name": "Wapping 1",
+      "players": [],
+      "total_score": 5
+    }
+  },
+  {
+    "match_id": "660060",
+    "season": "2026-27",
+    "division": 7,
+    "date": "2026-12-03",
+    "home": {
+      "name": "Wapping 1",
+      "players": [],
+      "total_score": 3
+    },
+    "away": {
+      "name": "Flick TTC 8",
+      "players": [],
+      "total_score": 7
+    }
   }
 ]

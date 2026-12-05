@@ -149,10 +149,11 @@ it 71% of the time, and the even split this used to assume was flattening the
 projected table at both ends: modelling it moves the slope of actual on
 projected from 1.61 to 1.38, where 1.00 would be right.
 
-The remaining compression is in the singles curve, and is not yet fixed. It
-runs the same way in all eight divisions, from 1.16 in Division 1 to 2.32 in
-Division 7 after the doubles is allowed for, so lower divisions are squashed
-hardest — consistent with the seed anchoring holding players near their
+The remaining compression measured 1.38, and **that figure does not survive
+an honest test** -- see "The compression was mostly my own test" below. It
+ran the same way in all eight divisions, from 1.16 in Division 1 to 2.32 in
+Division 7 after the doubles is allowed for, so lower divisions looked
+squashed hardest — consistent with the seed anchoring holding players near their
 division's median. Steepening `PREDICTION_SCALE` from 340 to about 200 closes
 it, and walk-forward Brier mildly prefers 240 over 340, but that rests on 232
 predictions and the rest of the evidence is in-sample. Do not move it on
@@ -296,6 +297,79 @@ player rated 1166 on a step of 34, a clean sweep is worth +16.4 against his
 own division and +27.2 called up to Division 4 -- 66% more, same step. The
 weight belongs in the surprise term and is already there; putting it in the
 step as well double-counts one fact, which is what the table above shows.
+
+### The compression was mostly my own test
+
+Every slope in this file above -- 1.61 before the doubles curve, 1.38 after
+-- came from the same setup: final ratings projecting the season that
+produced them. Splitting the season instead, building the ratings from
+matches up to 3 November and scoring the projected table against what the
+teams then did, gives a slope of **1.04, with a 95% band of 0.81 to 1.25**
+over 88 teams. That band excludes 1.38.
+
+So the projection's spread is probably about right and the residual
+compression was an artefact. It is not proof the other way: second-half
+records run to three to five matches a team, the band is wide, and the test
+is one split. But the confident 1.38 is not supported, and anything built on
+it should be treated as unfounded.
+
+What this does not touch: the doubles curve, which was measured on 285
+matches as a separate outcome the ratings never saw, and the best-three
+asymmetry, which was a like-for-like comparison.
+
+### The record-fitted estimate is not an improvement
+
+A tempting feature: show, beside each rating, the rating that best fits the
+player's own results, weighed against what their division looks like. It
+reads well -- it puts Ziye Ke at 1350 against his 1166, and marks Morpeth 11
+Jr's top half as underrated, which the table bears out. It is still wrong to
+ship.
+
+Walked forward over both seasons, predicting with the estimate instead of
+the rating is worse at every prior width, monotonically:
+
+| predicted on | Brier | vs rating |
+|---|---|---|
+| the rating | 0.0936 | |
+| estimate, tight prior | 0.0951 | +0.00156 |
+| estimate, moderate prior | 0.0970 | +0.00345 |
+| estimate, wide prior | 0.0985 | +0.00494 |
+
+At team level it looked like a win in sample -- slope 1.34 to 1.14, absolute
+error 0.65 to 0.48 -- and that evaporated on a split: 0.98 mean absolute
+error against the ratings' 0.98, with the wider priors over-spreading.
+
+The reason is that the rating *is already* an estimate from those results,
+and a better-made one. It weights later matches more, through a sequential
+update from the seed, and it shrinks a short record through a step schedule
+that has been tuned. The estimate throws both away and re-reads the same
+results with a flat average and an ad-hoc prior. It gains nothing and loses
+the order.
+
+It convinces because the cases anyone examines are the ones where the rating
+and the record disagree -- and those are exactly the cases where reading the
+record harder overfits. `walkforward_targeted.py` is the same lesson from the
+other end.
+
+### Five players are in the wrong division
+
+The league reclassifies a player into the higher division once they have
+turned out there three times. Nothing in this repository knows that, so the
+`division` field goes stale: Shirou Motegi is held at 4 with five turnouts in
+Division 2, Miguel Angel Garcia Ochagavia at 6 with six in Division 4. Five
+players are past the threshold.
+
+Appearances are counted per team and stay correct, so squad weighting and the
+projected table are unaffected. What it touches is the division a player is
+shown under, the prior any division-based reading uses, and what counts as
+playing up: a fourth turnout above your division is not a call-up, it is a
+home match. Splitting on that leaves 72 nights of real play-ups at -0.069
+(95% -0.121 to -0.016) against 7 reclassified ones, so the measurement barely
+moves -- but it will matter more as the season goes on.
+
+It also binds a captain. Three call-ups and the player belongs to the higher
+side, which is a real cost to the lower one, and it caps "play them up to
+find out how good they are" at three goes.
 
 ---
 

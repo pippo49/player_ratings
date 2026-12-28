@@ -61580,12 +61580,39 @@
     "date": "2026-12-01",
     "home": {
       "name": "Morpeth 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Emil Erkekov",
+          "player_id": "emil erkekov",
+          "games_won": 2
+        },
+        {
+          "name": "Klodian Shaqiri",
+          "player_id": "klodian shaqiri",
+          "games_won": 0
+        },
+        {
+          "name": "Abdullah Ubaidullah",
+          "player_id": "abdullah ubaidullah",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Fusion 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Jamal Dennison",
+          "player_id": "jamal dennison",
+          "games_won": 1
+        },
+        {
+          "name": "Nathaniel Smith",
+          "player_id": "nathaniel smith",
+          "games_won": 2
+        }
+      ],
       "total_score": 3
     }
   },
@@ -61612,12 +61639,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "St Katharines Trust 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Derek Abrefa",
+          "player_id": "derek abrefa",
+          "games_won": 2
+        },
+        {
+          "name": "Emmanuel Asante",
+          "player_id": "emmanuel asante",
+          "games_won": 2
+        },
+        {
+          "name": "Oleh Biletskyi",
+          "player_id": "oleh biletskyi",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Table Tennis Fight Club 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Hugo Gervais",
+          "player_id": "hugo gervais",
+          "games_won": 0
+        },
+        {
+          "name": "George Long",
+          "player_id": "george long",
+          "games_won": 0
+        },
+        {
+          "name": "Yifu Zhang",
+          "player_id": "yifu zhang",
+          "games_won": 3
+        }
+      ],
       "total_score": 3
     }
   },
@@ -61628,12 +61687,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "Flick TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Bingu Zhao",
+          "player_id": "bingu zhao",
+          "games_won": 1
+        },
+        {
+          "name": "Tomasz Watral",
+          "player_id": "tomasz watral",
+          "games_won": 2
+        },
+        {
+          "name": "Natalia Ivanova",
+          "player_id": "natalia ivanova",
+          "games_won": 3
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Prateek Godse",
+          "player_id": "prateek godse",
+          "games_won": 1
+        },
+        {
+          "name": "Jaycee Chan",
+          "player_id": "jaycee chan",
+          "games_won": 2
+        },
+        {
+          "name": "Evgeni Genchev",
+          "player_id": "evgeni genchev",
+          "games_won": 0
+        }
+      ],
       "total_score": 4
     }
   },
@@ -61644,12 +61735,39 @@
     "date": "2026-12-02",
     "home": {
       "name": "Fulham Brunswick 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Brandon Sangchin",
+          "player_id": "brandon sangchin",
+          "games_won": 0
+        },
+        {
+          "name": "Harry Watson",
+          "player_id": "harry watson",
+          "games_won": 1
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Apex 1",
-      "players": [],
+      "players": [
+        {
+          "name": "George Downing",
+          "player_id": "george downing",
+          "games_won": 2
+        },
+        {
+          "name": "Bryan Kwan",
+          "player_id": "bryan kwan",
+          "games_won": 2
+        },
+        {
+          "name": "Larry Trumpauskas",
+          "player_id": "larry trumpauskas",
+          "games_won": 1
+        }
+      ],
       "total_score": 9
     }
   },
@@ -61660,12 +61778,44 @@
     "date": "2026-12-03",
     "home": {
       "name": "Morpeth 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Sam Do",
+          "player_id": "sam do",
+          "games_won": 0
+        },
+        {
+          "name": "Sanga Quamina",
+          "player_id": "sanga quamina",
+          "games_won": 0
+        },
+        {
+          "name": "Kevin Kan",
+          "player_id": "kevin kan",
+          "games_won": 2
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "St Katharines Trust 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Rayan Ansari",
+          "player_id": "rayan ansari",
+          "games_won": 2
+        },
+        {
+          "name": "Kyle Murphy",
+          "player_id": "kyle murphy",
+          "games_won": 3
+        },
+        {
+          "name": "Daniel Howard",
+          "player_id": "daniel howard",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     }
   },
@@ -61676,12 +61826,44 @@
     "date": "2026-12-07",
     "home": {
       "name": "St Katharines Trust 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Peter Stahlman",
+          "player_id": "peter stahlman",
+          "games_won": 2
+        },
+        {
+          "name": "Nana Ansah",
+          "player_id": "nana ansah",
+          "games_won": 1
+        },
+        {
+          "name": "Kyle Murphy",
+          "player_id": "kyle murphy",
+          "games_won": 3
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Morpeth 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Prateek Godse",
+          "player_id": "prateek godse",
+          "games_won": 1
+        },
+        {
+          "name": "Evgeni Genchev",
+          "player_id": "evgeni genchev",
+          "games_won": 1
+        },
+        {
+          "name": "Sandor Tuczkanyuk",
+          "player_id": "sandor tuczkanyuk",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -61708,12 +61890,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Morpeth 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Klodian Shaqiri",
+          "player_id": "klodian shaqiri",
+          "games_won": 2
+        },
+        {
+          "name": "Abdullah Ubaidullah",
+          "player_id": "abdullah ubaidullah",
+          "games_won": 3
+        },
+        {
+          "name": "Tianyi Yu",
+          "player_id": "tianyi yu",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Flick TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Umberto Nico Giamundo",
+          "player_id": "umberto nico giamundo",
+          "games_won": 0
+        },
+        {
+          "name": "Tomasz Watral",
+          "player_id": "tomasz watral",
+          "games_won": 1
+        },
+        {
+          "name": "Natalia Ivanova",
+          "player_id": "natalia ivanova",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -61724,12 +61938,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Fusion 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Rikuto Morota",
+          "player_id": "rikuto morota",
+          "games_won": 3
+        },
+        {
+          "name": "Lorestas Trumpauskas",
+          "player_id": "lorestas trumpauskas",
+          "games_won": 3
+        },
+        {
+          "name": "David McKenzie",
+          "player_id": "david mckenzie",
+          "games_won": 1
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "St Katharines Trust 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Derek Abrefa",
+          "player_id": "derek abrefa",
+          "games_won": 0
+        },
+        {
+          "name": "Azeez Jamiu",
+          "player_id": "azeez jamiu",
+          "games_won": 1
+        },
+        {
+          "name": "Oleh Biletskyi",
+          "player_id": "oleh biletskyi",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -61740,12 +61986,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Apex 1",
-      "players": [],
+      "players": [
+        {
+          "name": "George Downing",
+          "player_id": "george downing",
+          "games_won": 3
+        },
+        {
+          "name": "Adam Alibhai",
+          "player_id": "adam alibhai",
+          "games_won": 3
+        },
+        {
+          "name": "Bryan Kwan",
+          "player_id": "bryan kwan",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     },
     "away": {
       "name": "Morpeth 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Sam Do",
+          "player_id": "sam do",
+          "games_won": 0
+        },
+        {
+          "name": "Kevin Kan",
+          "player_id": "kevin kan",
+          "games_won": 0
+        },
+        {
+          "name": "Daniel Kolesnik",
+          "player_id": "daniel kolesnik",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     }
   },
@@ -61756,12 +62034,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Table Tennis Fight Club 1",
-      "players": [],
+      "players": [
+        {
+          "name": "George Long",
+          "player_id": "george long",
+          "games_won": 1
+        },
+        {
+          "name": "Borui Chen",
+          "player_id": "borui chen",
+          "games_won": 2
+        },
+        {
+          "name": "Govind Shah",
+          "player_id": "govind shah",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Moberly 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Sherwin Remata",
+          "player_id": "sherwin remata",
+          "games_won": 3
+        },
+        {
+          "name": "Jogenes Senorin",
+          "player_id": "jogenes senorin",
+          "games_won": 0
+        },
+        {
+          "name": "Siya Hingorany",
+          "player_id": "siya hingorany",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -61772,12 +62082,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "Morpeth 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Jane Ji",
+          "player_id": "jane ji",
+          "games_won": 0
+        },
+        {
+          "name": "Sandor Tuczkanyuk",
+          "player_id": "sandor tuczkanyuk",
+          "games_won": 1
+        },
+        {
+          "name": "Prateek Godse",
+          "player_id": "prateek godse",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Apex 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Bryan Kwan",
+          "player_id": "bryan kwan",
+          "games_won": 3
+        },
+        {
+          "name": "George Downing",
+          "player_id": "george downing",
+          "games_won": 3
+        },
+        {
+          "name": "Adam Alibhai",
+          "player_id": "adam alibhai",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     }
   },
@@ -61788,12 +62130,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Moberly 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Niall Cameron",
+          "player_id": "niall cameron",
+          "games_won": 1
+        },
+        {
+          "name": "Jogenes Senorin",
+          "player_id": "jogenes senorin",
+          "games_won": 1
+        },
+        {
+          "name": "Moussa Mohamed",
+          "player_id": "moussa mohamed",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Fusion 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Josh Bruce",
+          "player_id": "josh bruce",
+          "games_won": 3
+        },
+        {
+          "name": "Rikuto Morota",
+          "player_id": "rikuto morota",
+          "games_won": 3
+        },
+        {
+          "name": "Patricia Ianau",
+          "player_id": "patricia ianau",
+          "games_won": 0
+        }
+      ],
       "total_score": 7
     }
   },
@@ -61804,12 +62178,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "St Katharines Trust 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Stanislav Chomobalev",
+          "player_id": "stanislav chomobalev",
+          "games_won": 3
+        },
+        {
+          "name": "Azeez Jamiu",
+          "player_id": "azeez jamiu",
+          "games_won": 3
+        },
+        {
+          "name": "Derek Abrefa",
+          "player_id": "derek abrefa",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Morpeth 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Tianyi Yu",
+          "player_id": "tianyi yu",
+          "games_won": 0
+        },
+        {
+          "name": "Klodian Shaqiri",
+          "player_id": "klodian shaqiri",
+          "games_won": 0
+        },
+        {
+          "name": "Munib Ahmad",
+          "player_id": "munib ahmad",
+          "games_won": 1
+        }
+      ],
       "total_score": 1
     }
   },
@@ -61820,12 +62226,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Flick TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Natalia Ivanova",
+          "player_id": "natalia ivanova",
+          "games_won": 2
+        },
+        {
+          "name": "Tomasz Watral",
+          "player_id": "tomasz watral",
+          "games_won": 2
+        },
+        {
+          "name": "Vitali Levytski",
+          "player_id": "vitali levytski",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "St Katharines Trust 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Daniel Howard",
+          "player_id": "daniel howard",
+          "games_won": 1
+        },
+        {
+          "name": "Peter Stahlman",
+          "player_id": "peter stahlman",
+          "games_won": 3
+        },
+        {
+          "name": "Nana Ansah",
+          "player_id": "nana ansah",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -61836,12 +62274,44 @@
     "date": "2026-12-17",
     "home": {
       "name": "Morpeth 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Derrick Liu",
+          "player_id": "derrick liu",
+          "games_won": 2
+        },
+        {
+          "name": "Sam Do",
+          "player_id": "sam do",
+          "games_won": 2
+        },
+        {
+          "name": "Sanga Quamina",
+          "player_id": "sanga quamina",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "AA Academy 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Viktor-Patrick Soki",
+          "player_id": "viktor patrick soki",
+          "games_won": 0
+        },
+        {
+          "name": "Petrica Alistar",
+          "player_id": "petrica alistar",
+          "games_won": 0
+        },
+        {
+          "name": "Romayne Stewart",
+          "player_id": "romayne stewart",
+          "games_won": 3
+        }
+      ],
       "total_score": 4
     }
   },
@@ -61852,12 +62322,44 @@
     "date": "2026-11-25",
     "home": {
       "name": "Morpeth 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Yuze Wang",
+          "player_id": "yuze wang",
+          "games_won": 3
+        },
+        {
+          "name": "Sanjiv Malhotra",
+          "player_id": "sanjiv malhotra",
+          "games_won": 3
+        },
+        {
+          "name": "Toan To",
+          "player_id": "toan to",
+          "games_won": 1
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Flick TTC 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Vitali Levytski",
+          "player_id": "vitali levytski",
+          "games_won": 1
+        },
+        {
+          "name": "Ben Richardson-Bunbury",
+          "player_id": "ben richardson bunbury",
+          "games_won": 0
+        },
+        {
+          "name": "Alexander Falaleev",
+          "player_id": "alexander falaleev",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -61868,12 +62370,44 @@
     "date": "2026-11-25",
     "home": {
       "name": "Fusion 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Stephen Ashby",
+          "player_id": "stephen ashby",
+          "games_won": 2
+        },
+        {
+          "name": "Carl Allen Pangilinan",
+          "player_id": "carl allen pangilinan",
+          "games_won": 2
+        },
+        {
+          "name": "Olaolu Awosika",
+          "player_id": "olaolu awosika",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Tulay Dundar",
+          "player_id": "tulay dundar",
+          "games_won": 2
+        },
+        {
+          "name": "Peter Hau",
+          "player_id": "peter hau",
+          "games_won": 0
+        },
+        {
+          "name": "Medht Mohamed",
+          "player_id": "medht mohamed",
+          "games_won": 2
+        }
+      ],
       "total_score": 4
     }
   },
@@ -61884,12 +62418,44 @@
     "date": "2026-11-30",
     "home": {
       "name": "Fusion 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Kaung Htet Paing",
+          "player_id": "kaung htet paing",
+          "games_won": 3
+        },
+        {
+          "name": "Oleksii Remnov",
+          "player_id": "oleksii remnov",
+          "games_won": 2
+        },
+        {
+          "name": "Anthony Orridge",
+          "player_id": "anthony orridge",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Yuze Wang",
+          "player_id": "yuze wang",
+          "games_won": 1
+        },
+        {
+          "name": "Sanjiv Malhotra",
+          "player_id": "sanjiv malhotra",
+          "games_won": 2
+        },
+        {
+          "name": "Simon Holohan",
+          "player_id": "simon holohan",
+          "games_won": 0
+        }
+      ],
       "total_score": 4
     }
   },
@@ -61900,12 +62466,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "Flick TTC 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Ivy CHAN",
+          "player_id": "ivy chan",
+          "games_won": 2
+        },
+        {
+          "name": "Juan Pablo Di Domenico",
+          "player_id": "juan pablo di domenico",
+          "games_won": 2
+        },
+        {
+          "name": "Fabio Nascimento",
+          "player_id": "fabio nascimento",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Fusion 3",
-      "players": [],
+      "players": [
+        {
+          "name": "James Ng Hing Cheung",
+          "player_id": "james ng hing cheung",
+          "games_won": 1
+        },
+        {
+          "name": "Dominik Hilger",
+          "player_id": "dominik hilger",
+          "games_won": 2
+        },
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -61916,12 +62514,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "Apex 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Sai Ki Lee",
+          "player_id": "sai ki lee",
+          "games_won": 3
+        },
+        {
+          "name": "Shaon Chapman",
+          "player_id": "shaon chapman",
+          "games_won": 3
+        },
+        {
+          "name": "Adam Toumi",
+          "player_id": "adam toumi",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     },
     "away": {
       "name": "Morpeth 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Medht Mohamed",
+          "player_id": "medht mohamed",
+          "games_won": 0
+        },
+        {
+          "name": "Tulay Dundar",
+          "player_id": "tulay dundar",
+          "games_won": 0
+        },
+        {
+          "name": "Jewels Uddin",
+          "player_id": "jewels uddin",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     }
   },
@@ -61932,12 +62562,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "Fusion 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Maurice Hesse",
+          "player_id": "maurice hesse",
+          "games_won": 3
+        },
+        {
+          "name": "Carl Allen Pangilinan",
+          "player_id": "carl allen pangilinan",
+          "games_won": 3
+        },
+        {
+          "name": "Alin Azis",
+          "player_id": "alin azis",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     },
     "away": {
       "name": "Moberly 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Michael Zeng Mayer",
+          "player_id": "michael zeng mayer",
+          "games_won": 0
+        },
+        {
+          "name": "Pavlo Rizanenko",
+          "player_id": "pavlo rizanenko",
+          "games_won": 0
+        },
+        {
+          "name": "Mohamed Alkaabi",
+          "player_id": "mohamed alkaabi",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     }
   },
@@ -61948,12 +62610,44 @@
     "date": "2026-12-07",
     "home": {
       "name": "Fusion 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Valeri Semeciuc",
+          "player_id": "valeri semeciuc",
+          "games_won": 2
+        },
+        {
+          "name": "Kaung Htet Paing",
+          "player_id": "kaung htet paing",
+          "games_won": 3
+        },
+        {
+          "name": "Vitalie Stratan",
+          "player_id": "vitalie stratan",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Flick TTC 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Vitali Levytski",
+          "player_id": "vitali levytski",
+          "games_won": 1
+        },
+        {
+          "name": "Laurent Putz",
+          "player_id": "laurent putz",
+          "games_won": 0
+        },
+        {
+          "name": "Neha Saxena",
+          "player_id": "neha saxena",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -61964,12 +62658,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "TJ TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Charles Essel",
+          "player_id": "charles essel",
+          "games_won": 3
+        },
+        {
+          "name": "Tanmoy Dey",
+          "player_id": "tanmoy dey",
+          "games_won": 2
+        },
+        {
+          "name": "Opeyemi Ogunleye",
+          "player_id": "opeyemi ogunleye",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Fusion 3",
-      "players": [],
+      "players": [
+        {
+          "name": "James Ng Hing Cheung",
+          "player_id": "james ng hing cheung",
+          "games_won": 0
+        },
+        {
+          "name": "Dominik Hilger",
+          "player_id": "dominik hilger",
+          "games_won": 0
+        },
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 2
+        }
+      ],
       "total_score": 2
     }
   },
@@ -61980,12 +62706,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Moberly 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Paul Anvari",
+          "player_id": "paul anvari",
+          "games_won": 0
+        },
+        {
+          "name": "Siya Hingorany",
+          "player_id": "siya hingorany",
+          "games_won": 2
+        },
+        {
+          "name": "David Kayo Ogunnusi",
+          "player_id": "david kayo ogunnusi",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "Apex 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Fabien Mauroy",
+          "player_id": "fabien mauroy",
+          "games_won": 2
+        },
+        {
+          "name": "Adam Toumi",
+          "player_id": "adam toumi",
+          "games_won": 3
+        },
+        {
+          "name": "Brian Kelleher",
+          "player_id": "brian kelleher",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     }
   },
@@ -61996,12 +62754,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Morpeth 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Yuze Wang",
+          "player_id": "yuze wang",
+          "games_won": 1
+        },
+        {
+          "name": "Sanjiv Malhotra",
+          "player_id": "sanjiv malhotra",
+          "games_won": 2
+        },
+        {
+          "name": "Toan To",
+          "player_id": "toan to",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "St Katharines Trust 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Naveed Chaudhry",
+          "player_id": "naveed chaudhry",
+          "games_won": 3
+        },
+        {
+          "name": "Jasdeep Anand",
+          "player_id": "jasdeep anand",
+          "games_won": 0
+        },
+        {
+          "name": "Anshuman Prasad",
+          "player_id": "anshuman prasad",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62012,12 +62802,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Fusion 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Maurice Hesse",
+          "player_id": "maurice hesse",
+          "games_won": 2
+        },
+        {
+          "name": "Carl Allen Pangilinan",
+          "player_id": "carl allen pangilinan",
+          "games_won": 3
+        },
+        {
+          "name": "Olaolu Awosika",
+          "player_id": "olaolu awosika",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Morpeth 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Elias Momann",
+          "player_id": "elias momann",
+          "games_won": 0
+        },
+        {
+          "name": "James Mullineaux",
+          "player_id": "james mullineaux",
+          "games_won": 1
+        },
+        {
+          "name": "Richard Thorne",
+          "player_id": "richard thorne",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62028,12 +62850,44 @@
     "date": "2026-12-10",
     "home": {
       "name": "Morpeth 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Medht Mohamed",
+          "player_id": "medht mohamed",
+          "games_won": 2
+        },
+        {
+          "name": "Peter Hau",
+          "player_id": "peter hau",
+          "games_won": 2
+        },
+        {
+          "name": "Jewels Uddin",
+          "player_id": "jewels uddin",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 5",
-      "players": [],
+      "players": [
+        {
+          "name": "James Mullineaux",
+          "player_id": "james mullineaux",
+          "games_won": 2
+        },
+        {
+          "name": "Umair Obaid",
+          "player_id": "umair obaid",
+          "games_won": 0
+        },
+        {
+          "name": "Kimmy Pui Lin Lai-Brown",
+          "player_id": "kimmy pui lin lai brown",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62044,12 +62898,44 @@
     "date": "2026-12-14",
     "home": {
       "name": "St Katharines Trust 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Naveed Chaudhry",
+          "player_id": "naveed chaudhry",
+          "games_won": 2
+        },
+        {
+          "name": "Jasdeep Anand",
+          "player_id": "jasdeep anand",
+          "games_won": 2
+        },
+        {
+          "name": "Gabriel Boachie",
+          "player_id": "gabriel boachie",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Fusion 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Valeri Semeciuc",
+          "player_id": "valeri semeciuc",
+          "games_won": 2
+        },
+        {
+          "name": "Oleksii Remnov",
+          "player_id": "oleksii remnov",
+          "games_won": 0
+        },
+        {
+          "name": "Vitalie Stratan",
+          "player_id": "vitalie stratan",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62060,12 +62946,44 @@
     "date": "2026-12-14",
     "home": {
       "name": "Fusion 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Sebastian HITCHCOCK-SPENCER",
+          "player_id": "sebastian hitchcock spencer",
+          "games_won": 3
+        },
+        {
+          "name": "Richard Jermyn",
+          "player_id": "richard jermyn",
+          "games_won": 3
+        },
+        {
+          "name": "Martin Smith",
+          "player_id": "martin smith",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     },
     "away": {
       "name": "Morpeth 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Peter Hau",
+          "player_id": "peter hau",
+          "games_won": 0
+        },
+        {
+          "name": "Katrina Yiwen Sun",
+          "player_id": "katrina yiwen sun",
+          "games_won": 0
+        },
+        {
+          "name": "Tulay Dundar",
+          "player_id": "tulay dundar",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     }
   },
@@ -62076,12 +62994,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Morpeth 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Vadym Krevs",
+          "player_id": "vadym krevs",
+          "games_won": 2
+        },
+        {
+          "name": "Vuong Ngo",
+          "player_id": "vuong ngo",
+          "games_won": 2
+        },
+        {
+          "name": "Kimmy Pui Lin Lai-Brown",
+          "player_id": "kimmy pui lin lai brown",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Moberly 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Siya Hingorany",
+          "player_id": "siya hingorany",
+          "games_won": 3
+        },
+        {
+          "name": "Michael Zeng Mayer",
+          "player_id": "michael zeng mayer",
+          "games_won": 0
+        },
+        {
+          "name": "Gabriel Concepcion",
+          "player_id": "gabriel concepcion",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62092,12 +63042,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Flick TTC 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Ivy CHAN",
+          "player_id": "ivy chan",
+          "games_won": 3
+        },
+        {
+          "name": "Alexander Falaleev",
+          "player_id": "alexander falaleev",
+          "games_won": 3
+        },
+        {
+          "name": "Jason Bouwman",
+          "player_id": "jason bouwman",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "TJ TTC 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Tajudeen Alao",
+          "player_id": "tajudeen alao",
+          "games_won": 0
+        },
+        {
+          "name": "Antioco Collu",
+          "player_id": "antioco collu",
+          "games_won": 1
+        },
+        {
+          "name": "Charles Essel",
+          "player_id": "charles essel",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62108,12 +63090,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Apex 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Fabien Mauroy",
+          "player_id": "fabien mauroy",
+          "games_won": 3
+        },
+        {
+          "name": "Sai Ki Lee",
+          "player_id": "sai ki lee",
+          "games_won": 3
+        },
+        {
+          "name": "Shaon Chapman",
+          "player_id": "shaon chapman",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Morpeth 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Edward Baker",
+          "player_id": "edward baker",
+          "games_won": 0
+        },
+        {
+          "name": "Carsten Hovestadt",
+          "player_id": "carsten hovestadt",
+          "games_won": 0
+        },
+        {
+          "name": "Ahad Miah",
+          "player_id": "ahad miah",
+          "games_won": 1
+        }
+      ],
       "total_score": 1
     }
   },
@@ -62140,12 +63154,44 @@
     "date": "2026-12-04",
     "home": {
       "name": "Greenhouse 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Zaid Aldilimi",
+          "player_id": "zaid aldilimi",
+          "games_won": 3
+        },
+        {
+          "name": "Nour Alamine",
+          "player_id": "nour alamine",
+          "games_won": 0
+        },
+        {
+          "name": "Luca Archard",
+          "player_id": "luca archard",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Walworth Gainsford",
-      "players": [],
+      "players": [
+        {
+          "name": "Heiley Wong",
+          "player_id": "heiley wong",
+          "games_won": 2
+        },
+        {
+          "name": "Nabil Chair",
+          "player_id": "nabil chair",
+          "games_won": 1
+        },
+        {
+          "name": "Matthew Lyth",
+          "player_id": "matthew lyth",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62156,12 +63202,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Walworth Gainsford",
-      "players": [],
+      "players": [
+        {
+          "name": "Nabil Chair",
+          "player_id": "nabil chair",
+          "games_won": 1
+        },
+        {
+          "name": "Omri Mukamel",
+          "player_id": "omri mukamel",
+          "games_won": 3
+        },
+        {
+          "name": "Winston Wong",
+          "player_id": "winston wong",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Irving 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Patrick Gilbert",
+          "player_id": "patrick gilbert",
+          "games_won": 1
+        },
+        {
+          "name": "Gary Lin",
+          "player_id": "gary lin",
+          "games_won": 1
+        },
+        {
+          "name": "Shirou Motegi",
+          "player_id": "shirou motegi",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62172,12 +63250,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Exiles 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Adam Johnson",
+          "player_id": "adam johnson",
+          "games_won": 2
+        },
+        {
+          "name": "Daniel De Gay",
+          "player_id": "daniel de gay",
+          "games_won": 2
+        },
+        {
+          "name": "Anthony Catt",
+          "player_id": "anthony catt",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Greenhouse 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Daniel Tan",
+          "player_id": "daniel tan",
+          "games_won": 0
+        },
+        {
+          "name": "Zakir Zephir",
+          "player_id": "zakir zephir",
+          "games_won": 1
+        },
+        {
+          "name": "Luna Archard",
+          "player_id": "luna archard",
+          "games_won": 3
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62204,12 +63314,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Fulham Brunswick 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Nima Taghviyat",
+          "player_id": "nima taghviyat",
+          "games_won": 3
+        },
+        {
+          "name": "Isaac Leung",
+          "player_id": "isaac leung",
+          "games_won": 3
+        },
+        {
+          "name": "Stephen Fagan",
+          "player_id": "stephen fagan",
+          "games_won": 0
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "AA Academy 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Thomas Orbach Otterbu",
+          "player_id": "thomas orbach otterbu",
+          "games_won": 1
+        },
+        {
+          "name": "Gouda Abdelrazek",
+          "player_id": "gouda abdelrazek",
+          "games_won": 1
+        },
+        {
+          "name": "Pierre Bouche",
+          "player_id": "pierre bouche",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62220,12 +63362,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Clissold 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Luke Smyth",
+          "player_id": "luke smyth",
+          "games_won": 1
+        },
+        {
+          "name": "Mehdi Guichard",
+          "player_id": "mehdi guichard",
+          "games_won": 0
+        },
+        {
+          "name": "Chris Beckley",
+          "player_id": "chris beckley",
+          "games_won": 2
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "St Katharines Trust 4",
-      "players": [],
+      "players": [
+        {
+          "name": "simon leon",
+          "player_id": "simon leon",
+          "games_won": 3
+        },
+        {
+          "name": "Rodro Kamrul",
+          "player_id": "rodro kamrul",
+          "games_won": 2
+        },
+        {
+          "name": "Asif Anwar",
+          "player_id": "asif anwar",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     }
   },
@@ -62236,12 +63410,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Morpeth 8",
-      "players": [],
+      "players": [
+        {
+          "name": "Elias Momann",
+          "player_id": "elias momann",
+          "games_won": 3
+        },
+        {
+          "name": "Grzegorz Paluch",
+          "player_id": "grzegorz paluch",
+          "games_won": 1
+        },
+        {
+          "name": "Peter Klinger",
+          "player_id": "peter klinger",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "St Katharines Trust 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Kelyan Laverdure",
+          "player_id": "kelyan laverdure",
+          "games_won": 2
+        },
+        {
+          "name": "Ben Mensah",
+          "player_id": "ben mensah",
+          "games_won": 2
+        },
+        {
+          "name": "Malik Diop",
+          "player_id": "malik diop",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62252,12 +63458,39 @@
     "date": "2026-12-11",
     "home": {
       "name": "Greenhouse 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Zaid Aldilimi",
+          "player_id": "zaid aldilimi",
+          "games_won": 2
+        },
+        {
+          "name": "Zeina Negam",
+          "player_id": "zeina negam",
+          "games_won": 2
+        },
+        {
+          "name": "Nour Alamine",
+          "player_id": "nour alamine",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Exiles 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Michael Loveder",
+          "player_id": "michael loveder",
+          "games_won": 0
+        },
+        {
+          "name": "Gareth Jones",
+          "player_id": "gareth jones",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -62268,12 +63501,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "Greenhouse 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Luna Archard",
+          "player_id": "luna archard",
+          "games_won": 2
+        },
+        {
+          "name": "Timur Hashimi",
+          "player_id": "timur hashimi",
+          "games_won": 1
+        },
+        {
+          "name": "Daniel Tan",
+          "player_id": "daniel tan",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Fulham Brunswick 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Ben Towers MBE",
+          "player_id": "ben towers mbe",
+          "games_won": 0
+        },
+        {
+          "name": "Nima Taghviyat",
+          "player_id": "nima taghviyat",
+          "games_won": 3
+        },
+        {
+          "name": "Malgorzata Muda",
+          "player_id": "malgorzata muda",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62284,12 +63549,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "Irving 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Alfredo Bianco",
+          "player_id": "alfredo bianco",
+          "games_won": 0
+        },
+        {
+          "name": "Shirou Motegi",
+          "player_id": "shirou motegi",
+          "games_won": 2
+        },
+        {
+          "name": "Chloe Ginn",
+          "player_id": "chloe ginn",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Exiles 2",
-      "players": [],
+      "players": [
+        {
+          "name": "John Crawford",
+          "player_id": "john crawford",
+          "games_won": 2
+        },
+        {
+          "name": "Michael Loveder",
+          "player_id": "michael loveder",
+          "games_won": 3
+        },
+        {
+          "name": "Gareth Jones",
+          "player_id": "gareth jones",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     }
   },
@@ -62300,12 +63597,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "AA Academy 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Pierre Bouche",
+          "player_id": "pierre bouche",
+          "games_won": 3
+        },
+        {
+          "name": "Gouda Abdelrazek",
+          "player_id": "gouda abdelrazek",
+          "games_won": 3
+        },
+        {
+          "name": "Shahid Jamil",
+          "player_id": "shahid jamil",
+          "games_won": 1
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Morpeth 8",
-      "players": [],
+      "players": [
+        {
+          "name": "Peter Klinger",
+          "player_id": "peter klinger",
+          "games_won": 1
+        },
+        {
+          "name": "Kenzo Boulton",
+          "player_id": "kenzo boulton",
+          "games_won": 0
+        },
+        {
+          "name": "Elias Momann",
+          "player_id": "elias momann",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62316,12 +63645,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Flick TTC 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Shreyansh Makhanasa",
+          "player_id": "shreyansh makhanasa",
+          "games_won": 1
+        },
+        {
+          "name": "Brandon Alcalde",
+          "player_id": "brandon alcalde",
+          "games_won": 3
+        },
+        {
+          "name": "Massimiliano D'Angelo",
+          "player_id": "massimiliano d angelo",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Walworth Gainsford",
-      "players": [],
+      "players": [
+        {
+          "name": "Winston Wong",
+          "player_id": "winston wong",
+          "games_won": 1
+        },
+        {
+          "name": "Omri Mukamel",
+          "player_id": "omri mukamel",
+          "games_won": 1
+        },
+        {
+          "name": "Nabil Chair",
+          "player_id": "nabil chair",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62332,12 +63693,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Greenhouse 2 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Luca Archard",
+          "player_id": "luca archard",
+          "games_won": 3
+        },
+        {
+          "name": "Zeina Negam",
+          "player_id": "zeina negam",
+          "games_won": 2
+        },
+        {
+          "name": "Nour Alamine",
+          "player_id": "nour alamine",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Exiles 1",
-      "players": [],
+      "players": [
+        {
+          "name": "John Crawford",
+          "player_id": "john crawford",
+          "games_won": 1
+        },
+        {
+          "name": "Daniel De Gay",
+          "player_id": "daniel de gay",
+          "games_won": 2
+        },
+        {
+          "name": "Anthony Catt",
+          "player_id": "anthony catt",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62348,12 +63741,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Walworth Tigers",
-      "players": [],
+      "players": [
+        {
+          "name": "Salvatore Bollito",
+          "player_id": "salvatore bollito",
+          "games_won": 1
+        },
+        {
+          "name": "Bing Siah",
+          "player_id": "bing siah",
+          "games_won": 3
+        },
+        {
+          "name": "Kim Lim",
+          "player_id": "kim lim",
+          "games_won": 0
+        }
+      ],
       "total_score": 4
     },
     "away": {
       "name": "Fusion 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Georges Corbineau",
+          "player_id": "georges corbineau",
+          "games_won": 2
+        },
+        {
+          "name": "Andy Grimes",
+          "player_id": "andy grimes",
+          "games_won": 2
+        },
+        {
+          "name": "David Cole",
+          "player_id": "david cole",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     }
   },
@@ -62364,12 +63789,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "AA Academy 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Viktor-Patrick Soki",
+          "player_id": "viktor patrick soki",
+          "games_won": 2
+        },
+        {
+          "name": "Petros Apostolou",
+          "player_id": "petros apostolou",
+          "games_won": 0
+        },
+        {
+          "name": "Sean Martin",
+          "player_id": "sean martin",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Table Tennis Fight Club 2",
-      "players": [],
+      "players": [
+        {
+          "name": "David Bottomley",
+          "player_id": "david bottomley",
+          "games_won": 2
+        },
+        {
+          "name": "Laurent ZERIRGUI",
+          "player_id": "laurent zerirgui",
+          "games_won": 1
+        },
+        {
+          "name": "Stefano Varisco",
+          "player_id": "stefano varisco",
+          "games_won": 3
+        }
+      ],
       "total_score": 7
     }
   },
@@ -62380,12 +63837,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Highbury 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Isaac Pena Salvatierra",
+          "player_id": "isaac pena salvatierra",
+          "games_won": 2
+        },
+        {
+          "name": "Kung Wai Chong",
+          "player_id": "kung wai chong",
+          "games_won": 1
+        },
+        {
+          "name": "Thomas Arnott",
+          "player_id": "thomas arnott",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Walworth Enigma",
-      "players": [],
+      "players": [
+        {
+          "name": "James Lennard",
+          "player_id": "james lennard",
+          "games_won": 0
+        },
+        {
+          "name": "Miran Tahir",
+          "player_id": "miran tahir",
+          "games_won": 2
+        },
+        {
+          "name": "Duong Yang",
+          "player_id": "duong yang",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62396,12 +63885,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Flick TTC 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Chloe Ireland",
+          "player_id": "chloe ireland",
+          "games_won": 3
+        },
+        {
+          "name": "David Chiu",
+          "player_id": "david chiu",
+          "games_won": 3
+        },
+        {
+          "name": "Gianluca Lucchin",
+          "player_id": "gianluca lucchin",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     },
     "away": {
       "name": "Highbury 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Julian Morgan",
+          "player_id": "julian morgan",
+          "games_won": 0
+        },
+        {
+          "name": "John Cung",
+          "player_id": "john cung",
+          "games_won": 0
+        },
+        {
+          "name": "Richie Zhang",
+          "player_id": "richie zhang",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     }
   },
@@ -62412,12 +63933,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Apex 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Michael Miller",
+          "player_id": "michael miller",
+          "games_won": 2
+        },
+        {
+          "name": "Chandra Prakash Sahu",
+          "player_id": "chandra prakash sahu",
+          "games_won": 2
+        },
+        {
+          "name": "Anson Soo",
+          "player_id": "anson soo",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Moberly 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Meysam Samanpour",
+          "player_id": "meysam samanpour",
+          "games_won": 0
+        },
+        {
+          "name": "Ahmed Ashraf",
+          "player_id": "ahmed ashraf",
+          "games_won": 0
+        },
+        {
+          "name": "Shiromi Aponso",
+          "player_id": "shiromi aponso",
+          "games_won": 3
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62428,12 +63981,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Fusion 6 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Stephen Ashby",
+          "player_id": "stephen ashby",
+          "games_won": 3
+        },
+        {
+          "name": "Harper Cole",
+          "player_id": "harper cole",
+          "games_won": 3
+        },
+        {
+          "name": "Estelle Domingo",
+          "player_id": "estelle domingo",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Irving 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Marco Vacca",
+          "player_id": "marco vacca",
+          "games_won": 1
+        },
+        {
+          "name": "Will Wood",
+          "player_id": "will wood",
+          "games_won": 0
+        },
+        {
+          "name": "Alex Shaw",
+          "player_id": "alex shaw",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -62444,12 +64029,44 @@
     "date": "2026-12-14",
     "home": {
       "name": "Fusion 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Andy Grimes",
+          "player_id": "andy grimes",
+          "games_won": 0
+        },
+        {
+          "name": "Georges Corbineau",
+          "player_id": "georges corbineau",
+          "games_won": 2
+        },
+        {
+          "name": "Simone Santarsiero",
+          "player_id": "simone santarsiero",
+          "games_won": 3
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Flick TTC 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Maxime Courmont",
+          "player_id": "maxime courmont",
+          "games_won": 2
+        },
+        {
+          "name": "Zicen Liao",
+          "player_id": "zicen liao",
+          "games_won": 1
+        },
+        {
+          "name": "Gianluca Lucchin",
+          "player_id": "gianluca lucchin",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62460,12 +64077,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "Walworth Enigma",
-      "players": [],
+      "players": [
+        {
+          "name": "James Lennard",
+          "player_id": "james lennard",
+          "games_won": 1
+        },
+        {
+          "name": "Bob Coull",
+          "player_id": "bob coull",
+          "games_won": 3
+        },
+        {
+          "name": "Miran Tahir",
+          "player_id": "miran tahir",
+          "games_won": 3
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Irving 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Philip Rolling",
+          "player_id": "philip rolling",
+          "games_won": 1
+        },
+        {
+          "name": "Miguel Angel Garcia Ochagavia",
+          "player_id": "miguel angel garcia ochagavia",
+          "games_won": 0
+        },
+        {
+          "name": "Nick Carter",
+          "player_id": "nick carter",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62476,12 +64125,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Moberly 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Meysam Samanpour",
+          "player_id": "meysam samanpour",
+          "games_won": 0
+        },
+        {
+          "name": "Supriya Saketharam",
+          "player_id": "supriya saketharam",
+          "games_won": 2
+        },
+        {
+          "name": "John Ferguson",
+          "player_id": "john ferguson",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "Highbury 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Kung Wai Chong",
+          "player_id": "kung wai chong",
+          "games_won": 3
+        },
+        {
+          "name": "Marcin Szymanski",
+          "player_id": "marcin szymanski",
+          "games_won": 2
+        },
+        {
+          "name": "Isaac Pena Salvatierra",
+          "player_id": "isaac pena salvatierra",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     }
   },
@@ -62492,12 +64173,44 @@
     "date": "2026-12-18",
     "home": {
       "name": "Fusion 6 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Calvin Yin",
+          "player_id": "calvin yin",
+          "games_won": 0
+        },
+        {
+          "name": "Harper Cole",
+          "player_id": "harper cole",
+          "games_won": 1
+        },
+        {
+          "name": "Stephen Ashby",
+          "player_id": "stephen ashby",
+          "games_won": 3
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Walworth Tigers",
-      "players": [],
+      "players": [
+        {
+          "name": "Ming Wei",
+          "player_id": "ming wei",
+          "games_won": 2
+        },
+        {
+          "name": "Wai-Liang Tan",
+          "player_id": "wai liang tan",
+          "games_won": 1
+        },
+        {
+          "name": "Salvatore Bollito",
+          "player_id": "salvatore bollito",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62508,12 +64221,44 @@
     "date": "2026-12-18",
     "home": {
       "name": "Table Tennis Fight Club 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Stefano Varisco",
+          "player_id": "stefano varisco",
+          "games_won": 3
+        },
+        {
+          "name": "Vaikkun Venkat",
+          "player_id": "vaikkun venkat",
+          "games_won": 2
+        },
+        {
+          "name": "Man Hin Chong",
+          "player_id": "man hin chong",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Apex 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Michael Miller",
+          "player_id": "michael miller",
+          "games_won": 0
+        },
+        {
+          "name": "MARCUS ANNEGARN",
+          "player_id": "marcus annegarn",
+          "games_won": 0
+        },
+        {
+          "name": "Anson Soo",
+          "player_id": "anson soo",
+          "games_won": 2
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62524,12 +64269,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Highbury 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Al Brown",
+          "player_id": "al brown",
+          "games_won": 1
+        },
+        {
+          "name": "Paul Puget",
+          "player_id": "paul puget",
+          "games_won": 1
+        },
+        {
+          "name": "Mike Goodland",
+          "player_id": "mike goodland",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "St Katharines Trust 5",
-      "players": [],
+      "players": [
+        {
+          "name": "ejaz Mohiuddin",
+          "player_id": "ejaz mohiuddin",
+          "games_won": 2
+        },
+        {
+          "name": "Nameer Jasim",
+          "player_id": "nameer jasim",
+          "games_won": 3
+        },
+        {
+          "name": "Louis Beerjeraz",
+          "player_id": "louis beerjeraz",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     }
   },
@@ -62540,12 +64317,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "St Katharines Trust 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Natalia Czarkowska",
+          "player_id": "natalia czarkowska",
+          "games_won": 0
+        },
+        {
+          "name": "Anna Rao",
+          "player_id": "anna rao",
+          "games_won": 0
+        },
+        {
+          "name": "Grace Stair",
+          "player_id": "grace stair",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     },
     "away": {
       "name": "Irving 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Viktor Varga",
+          "player_id": "viktor varga",
+          "games_won": 3
+        },
+        {
+          "name": "Tony Lee",
+          "player_id": "tony lee",
+          "games_won": 3
+        },
+        {
+          "name": "Miguel Angel Garcia Ochagavia",
+          "player_id": "miguel angel garcia ochagavia",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     }
   },
@@ -62556,12 +64365,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Flick TTC 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Matthias Kroeger",
+          "player_id": "matthias kroeger",
+          "games_won": 2
+        },
+        {
+          "name": "Leena Aldukali",
+          "player_id": "leena aldukali",
+          "games_won": 2
+        },
+        {
+          "name": "Genichiro Kanamori",
+          "player_id": "genichiro kanamori",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 10",
-      "players": [],
+      "players": [
+        {
+          "name": "hermos sun",
+          "player_id": "hermos sun",
+          "games_won": 3
+        },
+        {
+          "name": "Luca Minudel",
+          "player_id": "luca minudel",
+          "games_won": 0
+        },
+        {
+          "name": "Suzy Song",
+          "player_id": "suzy song",
+          "games_won": 0
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62572,12 +64413,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Fusion 8 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Haruki Bohl",
+          "player_id": "haruki bohl",
+          "games_won": 2
+        },
+        {
+          "name": "Andrew Zhang",
+          "player_id": "andrew zhang",
+          "games_won": 2
+        },
+        {
+          "name": "Tejasri Narula",
+          "player_id": "tejasri narula",
+          "games_won": 3
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Morpeth 9",
-      "players": [],
+      "players": [
+        {
+          "name": "Haochen Tao",
+          "player_id": "haochen tao",
+          "games_won": 0
+        },
+        {
+          "name": "Stuart Sweeney",
+          "player_id": "stuart sweeney",
+          "games_won": 2
+        },
+        {
+          "name": "Andee Ryder",
+          "player_id": "andee ryder",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62588,12 +64461,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Morpeth 11 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Ziqi Cai",
+          "player_id": "ziqi cai",
+          "games_won": 0
+        },
+        {
+          "name": "Abiram Chandramohan",
+          "player_id": "abiram chandramohan",
+          "games_won": 3
+        },
+        {
+          "name": "Max Reeves",
+          "player_id": "max reeves",
+          "games_won": 3
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Fusion 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Makanjuola Akinyemi",
+          "player_id": "makanjuola akinyemi",
+          "games_won": 1
+        },
+        {
+          "name": "Victor Edeki",
+          "player_id": "victor edeki",
+          "games_won": 1
+        },
+        {
+          "name": "Shola Coker",
+          "player_id": "shola coker",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62604,12 +64509,44 @@
     "date": "2026-12-15",
     "home": {
       "name": "Irving 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Chloe Ginn",
+          "player_id": "chloe ginn",
+          "games_won": 2
+        },
+        {
+          "name": "Viktor Varga",
+          "player_id": "viktor varga",
+          "games_won": 0
+        },
+        {
+          "name": "Tony Lee",
+          "player_id": "tony lee",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Flick TTC 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Matthias Kroeger",
+          "player_id": "matthias kroeger",
+          "games_won": 3
+        },
+        {
+          "name": "Astrid McAuliffe",
+          "player_id": "astrid mcauliffe",
+          "games_won": 1
+        },
+        {
+          "name": "Harry Kwok",
+          "player_id": "harry kwok",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     }
   },
@@ -62620,12 +64557,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "St Katharines Trust 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Igors Ivenkovs",
+          "player_id": "igors ivenkovs",
+          "games_won": 2
+        },
+        {
+          "name": "Nameer Jasim",
+          "player_id": "nameer jasim",
+          "games_won": 3
+        },
+        {
+          "name": "Roman Durniak",
+          "player_id": "roman durniak",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Morpeth 9",
-      "players": [],
+      "players": [
+        {
+          "name": "Stuart Sweeney",
+          "player_id": "stuart sweeney",
+          "games_won": 1
+        },
+        {
+          "name": "Howie Jaffe",
+          "player_id": "howie jaffe",
+          "games_won": 0
+        },
+        {
+          "name": "Suzy Song",
+          "player_id": "suzy song",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62636,12 +64605,44 @@
     "date": "2026-12-18",
     "home": {
       "name": "Fusion 8 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Haruki Bohl",
+          "player_id": "haruki bohl",
+          "games_won": 2
+        },
+        {
+          "name": "Andrew Zhang",
+          "player_id": "andrew zhang",
+          "games_won": 2
+        },
+        {
+          "name": "Tejasri Narula",
+          "player_id": "tejasri narula",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "St Katharines Trust 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Natalia Czarkowska",
+          "player_id": "natalia czarkowska",
+          "games_won": 2
+        },
+        {
+          "name": "Anna Rao",
+          "player_id": "anna rao",
+          "games_won": 0
+        },
+        {
+          "name": "Jacey Jin",
+          "player_id": "jacey jin",
+          "games_won": 2
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62652,12 +64653,44 @@
     "date": "2026-12-18",
     "home": {
       "name": "Morpeth 11 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Oluwatofunmi Fakeye",
+          "player_id": "oluwatofunmi fakeye",
+          "games_won": 1
+        },
+        {
+          "name": "Alexey Fomenko",
+          "player_id": "alexey fomenko",
+          "games_won": 1
+        },
+        {
+          "name": "Nathaniel Woodley",
+          "player_id": "nathaniel woodley",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     },
     "away": {
       "name": "Apex 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Srinbas Bhamidipati",
+          "player_id": "srinbas bhamidipati",
+          "games_won": 3
+        },
+        {
+          "name": "Anis Toumi",
+          "player_id": "anis toumi",
+          "games_won": 0
+        },
+        {
+          "name": "Henry Adam",
+          "player_id": "henry adam",
+          "games_won": 3
+        }
+      ],
       "total_score": 6
     }
   },
@@ -62668,12 +64701,44 @@
     "date": "2026-12-02",
     "home": {
       "name": "Fulham Brunswick 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Zaher Nasser",
+          "player_id": "zaher nasser",
+          "games_won": 2
+        },
+        {
+          "name": "Shashidhar Manandhar",
+          "player_id": "shashidhar manandhar",
+          "games_won": 2
+        },
+        {
+          "name": "Luigi Bianchi",
+          "player_id": "luigi bianchi",
+          "games_won": 2
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Morpeth 12",
-      "players": [],
+      "players": [
+        {
+          "name": "Zehao Zhang",
+          "player_id": "zehao zhang",
+          "games_won": 0
+        },
+        {
+          "name": "Mike Brady",
+          "player_id": "mike brady",
+          "games_won": 3
+        },
+        {
+          "name": "Larry Ren",
+          "player_id": "larry ren",
+          "games_won": 0
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62684,12 +64749,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Morpeth 12",
-      "players": [],
+      "players": [
+        {
+          "name": "Tunde Alabi",
+          "player_id": "tunde alabi",
+          "games_won": 3
+        },
+        {
+          "name": "Mike Brady",
+          "player_id": "mike brady",
+          "games_won": 3
+        },
+        {
+          "name": "Larry Ren",
+          "player_id": "larry ren",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Highbury 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Amiran Melua",
+          "player_id": "amiran melua",
+          "games_won": 0
+        },
+        {
+          "name": "Raphael Sobotka",
+          "player_id": "raphael sobotka",
+          "games_won": 1
+        },
+        {
+          "name": "Michele Zampa",
+          "player_id": "michele zampa",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -62700,12 +64797,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Highbury 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Rhys Headland",
+          "player_id": "rhys headland",
+          "games_won": 1
+        },
+        {
+          "name": "Stone NG",
+          "player_id": "stone ng",
+          "games_won": 1
+        },
+        {
+          "name": "Florian Nelsen",
+          "player_id": "florian nelsen",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "TJ TTC 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Dominik Toth",
+          "player_id": "dominik toth",
+          "games_won": 0
+        },
+        {
+          "name": "Michael Daramola",
+          "player_id": "michael daramola",
+          "games_won": 2
+        },
+        {
+          "name": "Henry Ulzen-Plange",
+          "player_id": "henry ulzen plange",
+          "games_won": 3
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62716,12 +64845,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Fusion 9 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Alfred Morley",
+          "player_id": "alfred morley",
+          "games_won": 2
+        },
+        {
+          "name": "Felix Brand",
+          "player_id": "felix brand",
+          "games_won": 2
+        },
+        {
+          "name": "Oliver Huang",
+          "player_id": "oliver huang",
+          "games_won": 1
+        }
+      ],
       "total_score": 6
     },
     "away": {
       "name": "Clissold 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Alexander Beerjeraz",
+          "player_id": "alexander beerjeraz",
+          "games_won": 3
+        },
+        {
+          "name": "Charlie Shan",
+          "player_id": "charlie shan",
+          "games_won": 0
+        },
+        {
+          "name": "Joshua Beckman",
+          "player_id": "joshua beckman",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     }
   },
@@ -62732,12 +64893,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Clissold 4 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Gene Valentine Taylor",
+          "player_id": "gene valentine taylor",
+          "games_won": 2
+        },
+        {
+          "name": "Daniel Cilibanov",
+          "player_id": "daniel cilibanov",
+          "games_won": 0
+        },
+        {
+          "name": "Daniel Lopez",
+          "player_id": "daniel lopez",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "Fulham Brunswick 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Luigi Bianchi",
+          "player_id": "luigi bianchi",
+          "games_won": 2
+        },
+        {
+          "name": "Shashidhar Manandhar",
+          "player_id": "shashidhar manandhar",
+          "games_won": 2
+        },
+        {
+          "name": "Neville Towers",
+          "player_id": "neville towers",
+          "games_won": 3
+        }
+      ],
       "total_score": 8
     }
   },
@@ -62748,12 +64941,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Table Tennis Fight Club 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Liudas Jakusovas",
+          "player_id": "liudas jakusovas",
+          "games_won": 2
+        },
+        {
+          "name": "Wahib Kamran",
+          "player_id": "wahib kamran",
+          "games_won": 0
+        },
+        {
+          "name": "Romil Goyal",
+          "player_id": "romil goyal",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "AA Academy 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Aman Kanwar",
+          "player_id": "aman kanwar",
+          "games_won": 2
+        },
+        {
+          "name": "Kevin Edge",
+          "player_id": "kevin edge",
+          "games_won": 1
+        },
+        {
+          "name": "Petros Apostolou",
+          "player_id": "petros apostolou",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62780,12 +65005,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Clissold 2",
-      "players": [],
+      "players": [
+        {
+          "name": "Alexander Beerjeraz",
+          "player_id": "alexander beerjeraz",
+          "games_won": 3
+        },
+        {
+          "name": "Joshua Beckman",
+          "player_id": "joshua beckman",
+          "games_won": 1
+        },
+        {
+          "name": "Shayden Weekes",
+          "player_id": "shayden weekes",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Morpeth 12",
-      "players": [],
+      "players": [
+        {
+          "name": "Tunde Alabi",
+          "player_id": "tunde alabi",
+          "games_won": 1
+        },
+        {
+          "name": "Mike Brady",
+          "player_id": "mike brady",
+          "games_won": 2
+        },
+        {
+          "name": "Kate Ha",
+          "player_id": "kate ha",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62796,12 +65053,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Fulham Brunswick 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Luigi Bianchi",
+          "player_id": "luigi bianchi",
+          "games_won": 0
+        },
+        {
+          "name": "Neville Towers",
+          "player_id": "neville towers",
+          "games_won": 1
+        },
+        {
+          "name": "Faris Maniem",
+          "player_id": "faris maniem",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Table Tennis Fight Club 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Romil Goyal",
+          "player_id": "romil goyal",
+          "games_won": 3
+        },
+        {
+          "name": "Mei Kubota",
+          "player_id": "mei kubota",
+          "games_won": 2
+        },
+        {
+          "name": "Liudas Jakusovas",
+          "player_id": "liudas jakusovas",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     }
   },
@@ -62812,12 +65101,44 @@
     "date": "2026-12-07",
     "home": {
       "name": "St Katharines Trust 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Ceri Jones",
+          "player_id": "ceri jones",
+          "games_won": 2
+        },
+        {
+          "name": "Ugur Yukseloglu",
+          "player_id": "ugur yukseloglu",
+          "games_won": 3
+        },
+        {
+          "name": "Senthoran Perananthan",
+          "player_id": "senthoran perananthan",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Clissold 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Shayden Weekes",
+          "player_id": "shayden weekes",
+          "games_won": 1
+        },
+        {
+          "name": "Harry Edwards",
+          "player_id": "harry edwards",
+          "games_won": 1
+        },
+        {
+          "name": "Janusz Carmello",
+          "player_id": "janusz carmello",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62828,12 +65149,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Irving 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Steve McLean",
+          "player_id": "steve mclean",
+          "games_won": 1
+        },
+        {
+          "name": "Ken Brady",
+          "player_id": "ken brady",
+          "games_won": 1
+        },
+        {
+          "name": "Gaurav Lakhotia",
+          "player_id": "gaurav lakhotia",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     },
     "away": {
       "name": "Flick TTC 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Agshin Nabiyev",
+          "player_id": "agshin nabiyev",
+          "games_won": 2
+        },
+        {
+          "name": "Radu Petre",
+          "player_id": "radu petre",
+          "games_won": 3
+        },
+        {
+          "name": "Siddhartha Gurung",
+          "player_id": "siddhartha gurung",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     }
   },
@@ -62844,12 +65197,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Highbury 6",
-      "players": [],
+      "players": [
+        {
+          "name": "RAYYAN EL HOMSI",
+          "player_id": "rayyan el homsi",
+          "games_won": 0
+        },
+        {
+          "name": "Rishabh Chaterjee",
+          "player_id": "rishabh chaterjee",
+          "games_won": 1
+        },
+        {
+          "name": "Tarun Abraham",
+          "player_id": "tarun abraham",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Table Tennis Fight Club 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Louise Van Damme",
+          "player_id": "louise van damme",
+          "games_won": 2
+        },
+        {
+          "name": "Slaven Kopanja",
+          "player_id": "slaven kopanja",
+          "games_won": 3
+        },
+        {
+          "name": "Adit Basu",
+          "player_id": "adit basu",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     }
   },
@@ -62860,12 +65245,39 @@
     "date": "2026-12-09",
     "home": {
       "name": "Flick TTC 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Isidore Yvernault",
+          "player_id": "isidore yvernault",
+          "games_won": 0
+        },
+        {
+          "name": "Andrey Shcherbakov",
+          "player_id": "andrey shcherbakov",
+          "games_won": 2
+        },
+        {
+          "name": "Teh Jin Lim",
+          "player_id": "teh jin lim",
+          "games_won": 2
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Highbury 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Tarun Abraham",
+          "player_id": "tarun abraham",
+          "games_won": 1
+        },
+        {
+          "name": "Rishabh Chaterjee",
+          "player_id": "rishabh chaterjee",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62876,12 +65288,44 @@
     "date": "2026-12-11",
     "home": {
       "name": "Morpeth 13 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Archie Matsuura-Heaton",
+          "player_id": "archie matsuura heaton",
+          "games_won": 1
+        },
+        {
+          "name": "Faizaan Owadally",
+          "player_id": "faizaan owadally",
+          "games_won": 0
+        },
+        {
+          "name": "Tom King",
+          "player_id": "tom king",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     },
     "away": {
       "name": "Table Tennis Fight Club 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Saakib Chawdry",
+          "player_id": "saakib chawdry",
+          "games_won": 2
+        },
+        {
+          "name": "Slaven Kopanja",
+          "player_id": "slaven kopanja",
+          "games_won": 3
+        },
+        {
+          "name": "Adit Basu",
+          "player_id": "adit basu",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     }
   },
@@ -62892,12 +65336,49 @@
     "date": "2026-12-15",
     "home": {
       "name": "TJ TTC 3",
-      "players": [],
+      "players": [
+        {
+          "name": "Matt Jones",
+          "player_id": "matt jones",
+          "games_won": 3
+        },
+        {
+          "name": "Fatiu Isiaku",
+          "player_id": "fatiu isiaku",
+          "games_won": 3
+        },
+        {
+          "name": "Olupelumi Osibona",
+          "player_id": "olupelumi osibona",
+          "games_won": 2
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Irving 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Gaurav Lakhotia",
+          "player_id": "gaurav lakhotia",
+          "games_won": 0
+        },
+        {
+          "name": "Jeremy Wootten",
+          "player_id": "jeremy wootten",
+          "games_won": 1
+        },
+        {
+          "name": "Scratched",
+          "player_id": "scratched",
+          "games_won": 0
+        },
+        {
+          "name": "Ken Brady",
+          "player_id": "ken brady",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -62908,12 +65389,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Clissold 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Harry Edwards",
+          "player_id": "harry edwards",
+          "games_won": 0
+        },
+        {
+          "name": "Dragan Vujovic",
+          "player_id": "dragan vujovic",
+          "games_won": 0
+        },
+        {
+          "name": "David Beckett",
+          "player_id": "david beckett",
+          "games_won": 0
+        }
+      ],
       "total_score": 0
     },
     "away": {
       "name": "Flick TTC 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Frank Wang",
+          "player_id": "frank wang",
+          "games_won": 3
+        },
+        {
+          "name": "Uwakmfon Utuk",
+          "player_id": "uwakmfon utuk",
+          "games_won": 3
+        },
+        {
+          "name": "Teh Jin Lim",
+          "player_id": "teh jin lim",
+          "games_won": 3
+        }
+      ],
       "total_score": 10
     }
   },
@@ -62924,12 +65437,44 @@
     "date": "2026-12-16",
     "home": {
       "name": "Flick TTC 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Radu Petre",
+          "player_id": "radu petre",
+          "games_won": 3
+        },
+        {
+          "name": "Thomas Muellners",
+          "player_id": "thomas muellners",
+          "games_won": 3
+        },
+        {
+          "name": "Alexander Petersen",
+          "player_id": "alexander petersen",
+          "games_won": 2
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "St Katharines Trust 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Ceri Jones",
+          "player_id": "ceri jones",
+          "games_won": 0
+        },
+        {
+          "name": "Ugur Yukseloglu",
+          "player_id": "ugur yukseloglu",
+          "games_won": 1
+        },
+        {
+          "name": "Senthoran Perananthan",
+          "player_id": "senthoran perananthan",
+          "games_won": 0
+        }
+      ],
       "total_score": 2
     }
   },
@@ -62940,12 +65485,39 @@
     "date": "2026-12-18",
     "home": {
       "name": "Morpeth 13 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Yuchen Zheng",
+          "player_id": "yuchen zheng",
+          "games_won": 2
+        },
+        {
+          "name": "Erikas Jurksaitis",
+          "player_id": "erikas jurksaitis",
+          "games_won": 0
+        },
+        {
+          "name": "Gustave Feld",
+          "player_id": "gustave feld",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Highbury 6",
-      "players": [],
+      "players": [
+        {
+          "name": "Tarun Abraham",
+          "player_id": "tarun abraham",
+          "games_won": 2
+        },
+        {
+          "name": "Rishabh Chaterjee",
+          "player_id": "rishabh chaterjee",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62956,12 +65528,44 @@
     "date": "2026-12-18",
     "home": {
       "name": "Table Tennis Fight Club 4",
-      "players": [],
+      "players": [
+        {
+          "name": "Yasin Shafi",
+          "player_id": "yasin shafi",
+          "games_won": 2
+        },
+        {
+          "name": "Weijie Chen",
+          "player_id": "weijie chen",
+          "games_won": 2
+        },
+        {
+          "name": "Slaven Kopanja",
+          "player_id": "slaven kopanja",
+          "games_won": 0
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Fulham Brunswick 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Oscar Dubois",
+          "player_id": "oscar dubois",
+          "games_won": 1
+        },
+        {
+          "name": "Constantin Bilbar",
+          "player_id": "constantin bilbar",
+          "games_won": 1
+        },
+        {
+          "name": "Zaher Nasser",
+          "player_id": "zaher nasser",
+          "games_won": 3
+        }
+      ],
       "total_score": 5
     }
   },
@@ -62972,12 +65576,44 @@
     "date": "2026-11-17",
     "home": {
       "name": "Highbury 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Kaushik Das",
+          "player_id": "kaushik das",
+          "games_won": 2
+        },
+        {
+          "name": "Aarez Das",
+          "player_id": "aarez das",
+          "games_won": 3
+        },
+        {
+          "name": "Taline Das",
+          "player_id": "taline das",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     },
     "away": {
       "name": "Canonbury 1",
-      "players": [],
+      "players": [
+        {
+          "name": "JOHN ORSULIK",
+          "player_id": "john orsulik",
+          "games_won": 0
+        },
+        {
+          "name": "Stephen Fowler",
+          "player_id": "stephen fowler",
+          "games_won": 1
+        },
+        {
+          "name": "Alistair Jones",
+          "player_id": "alistair jones",
+          "games_won": 2
+        }
+      ],
       "total_score": 3
     }
   },
@@ -62988,12 +65624,44 @@
     "date": "2026-12-03",
     "home": {
       "name": "Fulham Brunswick 6 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Youngwoo Kim",
+          "player_id": "youngwoo kim",
+          "games_won": 2
+        },
+        {
+          "name": "Fernando Gomez",
+          "player_id": "fernando gomez",
+          "games_won": 1
+        },
+        {
+          "name": "Anthony Iwaniuk",
+          "player_id": "anthony iwaniuk",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Highbury 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Kaushik Das",
+          "player_id": "kaushik das",
+          "games_won": 1
+        },
+        {
+          "name": "Aarez Das",
+          "player_id": "aarez das",
+          "games_won": 1
+        },
+        {
+          "name": "Sylvan Sterling",
+          "player_id": "sylvan sterling",
+          "games_won": 3
+        }
+      ],
       "total_score": 5
     }
   },
@@ -63004,12 +65672,44 @@
     "date": "2026-12-03",
     "home": {
       "name": "Fulham Brunswick 7 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Olivier Gea",
+          "player_id": "olivier gea",
+          "games_won": 0
+        },
+        {
+          "name": "Gabriel Faillat",
+          "player_id": "gabriel faillat",
+          "games_won": 3
+        },
+        {
+          "name": "Alexander Vougiouklis",
+          "player_id": "alexander vougiouklis",
+          "games_won": 2
+        }
+      ],
       "total_score": 5
     },
     "away": {
       "name": "Apex 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Ziye Ke",
+          "player_id": "ziye ke",
+          "games_won": 2
+        },
+        {
+          "name": "Kevin Liu",
+          "player_id": "kevin liu",
+          "games_won": 1
+        },
+        {
+          "name": "Sophia Nallalingham",
+          "player_id": "sophia nallalingham",
+          "games_won": 1
+        }
+      ],
       "total_score": 5
     }
   },
@@ -63020,12 +65720,44 @@
     "date": "2026-12-08",
     "home": {
       "name": "Highbury 7",
-      "players": [],
+      "players": [
+        {
+          "name": "Albert Schork",
+          "player_id": "albert schork",
+          "games_won": 2
+        },
+        {
+          "name": "Meshkat Maneshi",
+          "player_id": "meshkat maneshi",
+          "games_won": 2
+        },
+        {
+          "name": "Sylvan Sterling",
+          "player_id": "sylvan sterling",
+          "games_won": 3
+        }
+      ],
       "total_score": 8
     },
     "away": {
       "name": "Walworth Wonderers",
-      "players": [],
+      "players": [
+        {
+          "name": "Trent Sumner",
+          "player_id": "trent sumner",
+          "games_won": 0
+        },
+        {
+          "name": "Richard Chamberlain",
+          "player_id": "richard chamberlain",
+          "games_won": 1
+        },
+        {
+          "name": "Howard Hutchins",
+          "player_id": "howard hutchins",
+          "games_won": 1
+        }
+      ],
       "total_score": 2
     }
   },
@@ -63036,12 +65768,49 @@
     "date": "2026-12-08",
     "home": {
       "name": "Fusion 10",
-      "players": [],
+      "players": [
+        {
+          "name": "Clive Gregory",
+          "player_id": "clive gregory",
+          "games_won": 2
+        },
+        {
+          "name": "Sun-Sik IM",
+          "player_id": "sun sik im",
+          "games_won": 1
+        },
+        {
+          "name": "Jeremiah Olatunbosun",
+          "player_id": "jeremiah olatunbosun",
+          "games_won": 1
+        }
+      ],
       "total_score": 4
     },
     "away": {
       "name": "Wapping 1",
-      "players": [],
+      "players": [
+        {
+          "name": "Ruth Kelly",
+          "player_id": "ruth kelly",
+          "games_won": 3
+        },
+        {
+          "name": "Judith Pedersen",
+          "player_id": "judith pedersen",
+          "games_won": 0
+        },
+        {
+          "name": "Alistair Gunn",
+          "player_id": "alistair gunn",
+          "games_won": 2
+        },
+        {
+          "name": "Scratched",
+          "player_id": "scratched",
+          "games_won": 0
+        }
+      ],
       "total_score": 6
     }
   },
@@ -63052,12 +65821,44 @@
     "date": "2026-12-09",
     "home": {
       "name": "Flick TTC 8",
-      "players": [],
+      "players": [
+        {
+          "name": "Shu Ming",
+          "player_id": "shu ming",
+          "games_won": 2
+        },
+        {
+          "name": "Jingxin Wang",
+          "player_id": "jingxin wang",
+          "games_won": 3
+        },
+        {
+          "name": "Aayush Choudhury",
+          "player_id": "aayush choudhury",
+          "games_won": 3
+        }
+      ],
       "total_score": 9
     },
     "away": {
       "name": "Highbury 8",
-      "players": [],
+      "players": [
+        {
+          "name": "Tom Standen-Jewell",
+          "player_id": "tom standen jewell",
+          "games_won": 1
+        },
+        {
+          "name": "Peter Cutler",
+          "player_id": "peter cutler",
+          "games_won": 0
+        },
+        {
+          "name": "Daniel Radzinsky",
+          "player_id": "daniel radzinsky",
+          "games_won": 0
+        }
+      ],
       "total_score": 1
     }
   },
@@ -63068,12 +65869,44 @@
     "date": "2026-12-10",
     "home": {
       "name": "Fulham Brunswick 6 Jr",
-      "players": [],
+      "players": [
+        {
+          "name": "Fernando Gomez",
+          "player_id": "fernando gomez",
+          "games_won": 0
+        },
+        {
+          "name": "Youngwoo Kim",
+          "player_id": "youngwoo kim",
+          "games_won": 2
+        },
+        {
+          "name": "Anthony Iwaniuk",
+          "player_id": "anthony iwaniuk",
+          "games_won": 1
+        }
+      ],
       "total_score": 3
     },
     "away": {
       "name": "Apex 5",
-      "players": [],
+      "players": [
+        {
+          "name": "Hin Yan Ching Ching",
+          "player_id": "hin yan ching ching",
+          "games_won": 2
+        },
+        {
+          "name": "Ziye Ke",
+          "player_id": "ziye ke",
+          "games_won": 3
+        },
+        {
+          "name": "Kevin Liu",
+          "player_id": "kevin liu",
+          "games_won": 1
+        }
+      ],
       "total_score": 7
     }
   }

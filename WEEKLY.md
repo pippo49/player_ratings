@@ -24,11 +24,14 @@ mkdir -p /mnt/c/Users/ThroX/Downloads/tt365
 
 **2. Save three pages** into that folder, as **Webpage, HTML Only**:
 
-```
-https://www.tabletennis365.com/CentralLondon/Fixtures?leagueName=Winter%202026-27
-https://www.tabletennis365.com/CentralLondon/Ranking
-https://www.tabletennis365.com/CentralLondon/Ranking?p=2
-```
+- <https://www.tabletennis365.com/CentralLondon/Fixtures?leagueName=Winter%202026-27>
+- <https://www.tabletennis365.com/CentralLondon/Ranking>
+- <https://www.tabletennis365.com/CentralLondon/Ranking?p=2>
+
+Check for a `?p=3` on the ranking as the season fills up, and save that too.
+All three are wanted every week: without the two ranking pages the player
+ratings do not move, and `import_saved.py` stops and says so rather than
+publishing last week's as this week's.
 
 ```bash
 # 3. update — publishes straight away

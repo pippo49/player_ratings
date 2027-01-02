@@ -30,6 +30,7 @@ by the two team names.
 import argparse
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 from cache import load_matches, merge_matches, save_matches
